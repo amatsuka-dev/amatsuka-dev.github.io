@@ -1,0 +1,168 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
+
+> Task :compileJava
+> Task :processResources
+> Task :classes
+
+> Task :compileClientJava FAILED
+/tmp/proj/src/client/java/com/webshooter/client/CocoonFeatureRenderer.java:49: error: renderBakedItemModel(BakedModel,ItemStack,int,int,MatrixStack,VertexConsumer) has private access in ItemRenderer
+        mc.getItemRenderer().renderBakedItemModel(model, ItemStack.EMPTY, light, OverlayTexture.DEFAULT_UV, matrices, vc);
+                            ^
+1 error
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796878196921.json
+
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileClientJava'.
+> Compilation failed; see the compiler output below.
+  /tmp/proj/src/client/java/com/webshooter/client/CocoonFeatureRenderer.java:49: error: renderBakedItemModel(BakedModel,ItemStack,int,int,MatrixStack,VertexConsumer) has private access in ItemRenderer
+          mc.getItemRenderer().renderBakedItemModel(model, ItemStack.EMPTY, light, OverlayTexture.DEFAULT_UV, matrices, vc);
+                              ^
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 34s
+3 actionable tasks: 3 executed
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./.gitignore
+./LEEME_PROYECTO.txt
+./README.md
+./build.gradle
+./docs/SPEC.md
+./gradle.properties
+./optional/ModMenuIntegration.java
+./settings.gradle
+./src/client/java/com/webshooter/client/ClientWebController.java
+./src/client/java/com/webshooter/client/CocoonFeatureRenderer.java
+./src/client/java/com/webshooter/client/CocoonStrandRenderer.java
+./src/client/java/com/webshooter/client/CombatClient.java
+./src/client/java/com/webshooter/client/PolishClient.java
+./src/client/java/com/webshooter/client/SwingPhysics.java
+./src/client/java/com/webshooter/client/WebPose.java
+./src/client/java/com/webshooter/client/WebPoseApplier.java
+./src/client/java/com/webshooter/client/WebProjectileRenderer.java
+./src/client/java/com/webshooter/client/WebRenderer.java
+./src/client/java/com/webshooter/client/WebShooterClient.java
+./src/client/java/com/webshooter/client/WebShooterConfigScreen.java
+./src/client/java/com/webshooter/client/ZipPhysics.java
+./src/client/java/com/webshooter/client/mixin/KeyboardInputMixin.java
+./src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java
+./src/client/java/com/webshooter/client/mixin/PlayerEntityRendererMixin.java
+./src/main/java/com/webshooter/ModItems.java
+./src/main/java/com/webshooter/WebShooterMod.java
+./src/main/java/com/webshooter/combat/CombatManager.java
+./src/main/java/com/webshooter/config/WebShooterConfig.java
+./src/main/java/com/webshooter/effect/ModEffects.java
+./src/main/java/com/webshooter/effect/WebbedStatusEffect.java
+./src/main/java/com/webshooter/entity/ModEntities.java
+./src/main/java/com/webshooter/entity/WebProjectileEntity.java
+./src/main/java/com/webshooter/item/WebShooterItem.java
+./src/main/java/com/webshooter/mixin/ServerPlayNetworkHandlerAccessor.java
+./src/main/java/com/webshooter/net/AnchorData.java
+./src/main/java/com/webshooter/net/CocoonPinS2CPayload.java
+./src/main/java/com/webshooter/net/CombatShotC2SPayload.java
+./src/main/java/com/webshooter/net/ConfigSyncS2CPayload.java
+./src/main/java/com/webshooter/net/WebShooterNetworking.java
+./src/main/java/com/webshooter/net/WebStateC2SPayload.java
+./src/main/java/com/webshooter/net/WebStateS2CPayload.java
+./src/main/java/com/webshooter/sound/ModSounds.java
+./src/main/java/com/webshooter/state/PlayerWebStates.java
+./src/main/java/com/webshooter/state/WebState.java
+./src/main/java/com/webshooter/util/AnchorFinder.java
+./src/main/java/com/webshooter/util/ArmAlternator.java
+./src/main/java/com/webshooter/util/RateLimiter.java
+./src/main/java/com/webshooter/util/ShooterHands.java
+./src/main/java/com/webshooter/util/WebArms.java
+./src/main/java/com/webshooter/util/WebOrigin.java
+./src/main/resources/assets/webshooter/lang/en_us.json
+./src/main/resources/assets/webshooter/lang/es_es.json
+./src/main/resources/assets/webshooter/lang/es_mx.json
+./src/main/resources/assets/webshooter/models/item/web_cocoon.json
+./src/main/resources/assets/webshooter/models/item/web_shooter.json
+./src/main/resources/assets/webshooter/sounds.json
+./src/main/resources/assets/webshooter/textures/entity/web_strand.png
+./src/main/resources/assets/webshooter/textures/item/web_cocoon.png
+./src/main/resources/assets/webshooter/textures/item/web_shooter_clasic.png
+./src/main/resources/assets/webshooter/textures/item/web_tip.png
+./src/main/resources/assets/webshooter/textures/mob_effect/webbed.png
+./src/main/resources/fabric.mod.json
+./src/main/resources/webshooter.client.mixins.json
+./src/main/resources/webshooter.mixins.json
+--- build.gradle ---
+plugins {
+	id 'fabric-loom' version '1.9-SNAPSHOT'
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	mavenCentral()
+}
+
+loom {
+	// Código de cliente en src/client, común en src/main.
+	splitEnvironmentSourceSets()
+
+	mods {
+		"webshooter" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.encoding = "UTF-8"
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.toVersion(21)
+	targetCompatibility = JavaVersion.toVersion(21)
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+build/resources/main/assets/webshooter/lang/en_us.json
+build/resources/main/assets/webshooter/lang/es_es.json
+build/resources/main/assets/webshooter/lang/es_mx.json
+build/resources/main/assets/webshooter/models/item/web_cocoon.json
+build/resources/main/assets/webshooter/models/item/web_shooter.json
+build/resources/main/assets/webshooter/sounds.json
+build/resources/main/assets/webshooter/textures/entity/web_strand.png
+build/resources/main/assets/webshooter/textures/item/web_cocoon.png
+build/resources/main/assets/webshooter/textures/item/web_shooter_clasic.png
+build/resources/main/assets/webshooter/textures/item/web_tip.png
+build/resources/main/assets/webshooter/textures/mob_effect/webbed.png
+build/resources/main/fabric.mod.json
+build/resources/main/webshooter.client.mixins.json
+build/resources/main/webshooter.mixins.json
+--- .jar generados ---
+===== FIN DIAGNOSTICO =====
