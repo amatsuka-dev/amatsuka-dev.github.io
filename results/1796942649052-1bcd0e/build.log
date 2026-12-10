@@ -24,7 +24,7 @@ Fabric Loom: 1.9.2
 > Task :remapSourcesJar
 > Task :assemble
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796933657309.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796942683736.json
 
 [Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
 
@@ -34,7 +34,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 33s
+BUILD SUCCESSFUL in 19s
 9 actionable tasks: 9 executed
 
 ===== DIAGNOSTICO =====
@@ -45,6 +45,7 @@ BUILD SUCCESSFUL in 33s
 ./PRUEBAS_0.10.1.txt
 ./PRUEBAS_0.11.1.txt
 ./PRUEBAS_0.11.1_fixed.txt
+./PRUEBAS_0.11.9.txt
 ./PRUEBAS_0.8.1.txt
 ./PRUEBAS_0.9.0.txt
 ./PRUEBAS_0.9.1.txt
@@ -69,14 +70,18 @@ BUILD SUCCESSFUL in 33s
 ./src/client/java/com/webshooter/client/ClientWebController.java
 ./src/client/java/com/webshooter/client/ClimbPhysics.java
 ./src/client/java/com/webshooter/client/CocoonFeatureRenderer.java
+./src/client/java/com/webshooter/client/CocoonGeoRenderer.java
 ./src/client/java/com/webshooter/client/CocoonStrandRenderer.java
 ./src/client/java/com/webshooter/client/CombatClient.java
 ./src/client/java/com/webshooter/client/DivePhysics.java
 ./src/client/java/com/webshooter/client/FirstPersonArm.java
 ./src/client/java/com/webshooter/client/KeyShare.java
+./src/client/java/com/webshooter/client/Parkour.java
 ./src/client/java/com/webshooter/client/PolishClient.java
 ./src/client/java/com/webshooter/client/SlingPhysics.java
+./src/client/java/com/webshooter/client/SpeedFx.java
 ./src/client/java/com/webshooter/client/SpiderRig.java
+./src/client/java/com/webshooter/client/SuperJump.java
 ./src/client/java/com/webshooter/client/SwingAssist.java
 ./src/client/java/com/webshooter/client/SwingPhysics.java
 ./src/client/java/com/webshooter/client/WebAnimator.java
@@ -86,6 +91,7 @@ BUILD SUCCESSFUL in 33s
 ./src/client/java/com/webshooter/client/WebProjectileRenderer.java
 ./src/client/java/com/webshooter/client/WebRenderer.java
 ./src/client/java/com/webshooter/client/WebRope.java
+./src/client/java/com/webshooter/client/WebShellRenderer.java
 ./src/client/java/com/webshooter/client/WebShooterClient.java
 ./src/client/java/com/webshooter/client/WebShooterConfigScreen.java
 ./src/client/java/com/webshooter/client/WebShooterOptionsScreen.java
@@ -264,104 +270,104 @@ build/resources/main/assets/webshooter/textures/mob_effect/webbed.png
 build/resources/main/fabric.mod.json
 build/resources/main/webshooter.mixins.json
 --- .jar generados ---
-## /tmp/proj/build/devlibs/webshooter-0.11.1-dev.jar
-Archive:  /tmp/proj/build/devlibs/webshooter-0.11.1-dev.jar
+## /tmp/proj/build/devlibs/webshooter-0.11.12-dev.jar
+Archive:  /tmp/proj/build/devlibs/webshooter-0.11.12-dev.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  2026-12-10 20:14   META-INF/
-       25  2026-12-10 20:14   META-INF/MANIFEST.MF
-        0  2026-12-10 20:14   com/
-        0  2026-12-10 20:14   com/webshooter/
-        0  2026-12-10 20:14   com/webshooter/util/
-     1811  2026-12-10 20:14   com/webshooter/util/AnchorFinder$Result.class
-      694  2026-12-10 20:14   com/webshooter/util/WebArms.class
-     2489  2026-12-10 20:14   com/webshooter/util/WebOrigin.class
-     3019  2026-12-10 20:14   com/webshooter/util/RateLimiter.class
-     2544  2026-12-10 20:14   com/webshooter/util/ShooterHands.class
-     5120  2026-12-10 20:14   com/webshooter/util/AnchorFinder.class
-     2054  2026-12-10 20:14   com/webshooter/util/ArmAlternator.class
-        0  2026-12-10 20:14   com/webshooter/net/
-     4570  2026-12-10 20:14   com/webshooter/net/WebStateS2CPayload.class
-     9815  2026-12-10 20:14   com/webshooter/net/BridgeNetworking.class
-     4128  2026-12-10 20:14   com/webshooter/net/WebStateC2SPayload.class
-     4929  2026-12-10 20:14   com/webshooter/net/BridgeData.class
-     3777  2026-12-10 20:14   com/webshooter/net/BridgeCreateC2SPayload.class
-     4228  2026-12-10 20:14   com/webshooter/net/BridgeSyncS2CPayload.class
-     3378  2026-12-10 20:14   com/webshooter/net/DualAnchorC2SPayload.class
-     4066  2026-12-10 20:14   com/webshooter/net/ConfigSyncS2CPayload.class
-     3281  2026-12-10 20:14   com/webshooter/net/CombatShotC2SPayload.class
-    16541  2026-12-10 20:14   com/webshooter/net/WebShooterNetworking.class
-     4180  2026-12-10 20:14   com/webshooter/net/AnchorData.class
-     3248  2026-12-10 20:14   com/webshooter/net/WebGrabC2SPayload.class
-     4622  2026-12-10 20:14   com/webshooter/net/CocoonPinS2CPayload.class
-     3909  2026-12-10 20:14   com/webshooter/net/DualAnchorS2CPayload.class
-## /tmp/proj/build/devlibs/webshooter-0.11.1-sources.jar
-Archive:  /tmp/proj/build/devlibs/webshooter-0.11.1-sources.jar
+        0  2026-12-10 22:44   META-INF/
+       25  2026-12-10 22:44   META-INF/MANIFEST.MF
+        0  2026-12-10 22:44   com/
+        0  2026-12-10 22:44   com/webshooter/
+     3323  2026-12-10 22:44   com/webshooter/ModItems.class
+        0  2026-12-10 22:44   com/webshooter/config/
+    12032  2026-12-10 22:44   com/webshooter/config/WebShooterConfig.class
+        0  2026-12-10 22:44   com/webshooter/util/
+     2054  2026-12-10 22:44   com/webshooter/util/ArmAlternator.class
+      694  2026-12-10 22:44   com/webshooter/util/WebArms.class
+     5120  2026-12-10 22:44   com/webshooter/util/AnchorFinder.class
+     2489  2026-12-10 22:44   com/webshooter/util/WebOrigin.class
+     1811  2026-12-10 22:44   com/webshooter/util/AnchorFinder$Result.class
+     2639  2026-12-10 22:44   com/webshooter/util/ShooterHands.class
+     3019  2026-12-10 22:44   com/webshooter/util/RateLimiter.class
+        0  2026-12-10 22:44   com/webshooter/combat/
+    19110  2026-12-10 22:44   com/webshooter/combat/CombatManager.class
+      918  2026-12-10 22:44   com/webshooter/combat/CombatManager$Cocoon.class
+      452  2026-12-10 22:44   com/webshooter/combat/CombatManager$Hit.class
+      573  2026-12-10 22:44   com/webshooter/combat/CombatManager$WebLayer.class
+        0  2026-12-10 22:44   com/webshooter/bridge/
+     4789  2026-12-10 22:44   com/webshooter/bridge/BridgeManager.class
+     2338  2026-12-10 22:44   com/webshooter/bridge/BridgeManager$Bridge.class
+     1163  2026-12-10 22:44   com/webshooter/WebShooterMod.class
+        0  2026-12-10 22:44   com/webshooter/entity/
+    10521  2026-12-10 22:44   com/webshooter/entity/WebProjectileEntity.class
+     2634  2026-12-10 22:44   com/webshooter/entity/ModEntities.class
+## /tmp/proj/build/devlibs/webshooter-0.11.12-sources.jar
+Archive:  /tmp/proj/build/devlibs/webshooter-0.11.12-sources.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  2026-12-10 20:14   META-INF/
-       25  2026-12-10 20:14   META-INF/MANIFEST.MF
-        0  2026-12-10 20:13   assets/
-        0  2026-12-10 20:13   assets/webshooter/
-        0  2026-12-10 20:13   assets/webshooter/spider/
-     6789  2026-12-10 20:13   assets/webshooter/spider/capullo_spider_web.geo.json
-     2385  2026-12-10 20:13   assets/webshooter/spider/spider_person.geo.json
-   167010  2026-12-10 20:13   assets/webshooter/spider/spider_person.animation.json
-      487  2026-12-10 20:13   webshooter.client.mixins.json
-        0  2026-12-10 20:13   com/
-        0  2026-12-10 20:13   com/webshooter/
-        0  2026-12-10 20:13   com/webshooter/client/
-     2336  2026-12-10 20:13   com/webshooter/client/BridgePhysics.java
-    34382  2026-12-10 20:13   com/webshooter/client/ClientWebController.java
-     3125  2026-12-10 20:13   com/webshooter/client/CocoonStrandRenderer.java
-     6590  2026-12-10 20:13   com/webshooter/client/PolishClient.java
-     1985  2026-12-10 20:13   com/webshooter/client/WebProjectileRenderer.java
-     7688  2026-12-10 20:13   com/webshooter/client/WebRope.java
-     7994  2026-12-10 20:13   com/webshooter/client/ZipPhysics.java
-      462  2026-12-10 20:13   com/webshooter/client/WebShooterClient.java
-     3533  2026-12-10 20:13   com/webshooter/client/DivePhysics.java
-     2381  2026-12-10 20:13   com/webshooter/client/WebShooterOptionsScreen.java
-     6604  2026-12-10 20:13   com/webshooter/client/WebRenderer.java
-    12562  2026-12-10 20:13   com/webshooter/client/SwingPhysics.java
-    10592  2026-12-10 20:13   com/webshooter/client/SpiderRig.java
-     5202  2026-12-10 20:13   com/webshooter/client/CombatClient.java
-    17530  2026-12-10 20:13   com/webshooter/client/ClimbPhysics.java
-## /tmp/proj/build/libs/webshooter-0.11.1-sources.jar
-Archive:  /tmp/proj/build/libs/webshooter-0.11.1-sources.jar
+        0  2026-12-10 22:44   META-INF/
+       25  2026-12-10 22:44   META-INF/MANIFEST.MF
+        0  2026-12-10 22:44   assets/
+        0  2026-12-10 22:44   assets/webshooter/
+        0  2026-12-10 22:44   assets/webshooter/spider/
+     2385  2026-12-10 22:44   assets/webshooter/spider/spider_person.geo.json
+     6789  2026-12-10 22:44   assets/webshooter/spider/capullo_spider_web.geo.json
+   167010  2026-12-10 22:44   assets/webshooter/spider/spider_person.animation.json
+      487  2026-12-10 22:44   webshooter.client.mixins.json
+        0  2026-12-10 22:44   com/
+        0  2026-12-10 22:44   com/webshooter/
+        0  2026-12-10 22:44   com/webshooter/client/
+    37193  2026-12-10 22:44   com/webshooter/client/ClientWebController.java
+     7994  2026-12-10 22:44   com/webshooter/client/ZipPhysics.java
+     2381  2026-12-10 22:44   com/webshooter/client/WebShooterOptionsScreen.java
+     2336  2026-12-10 22:44   com/webshooter/client/BridgePhysics.java
+    12562  2026-12-10 22:44   com/webshooter/client/SwingPhysics.java
+     2798  2026-12-10 22:44   com/webshooter/client/WebHoldSound.java
+    17846  2026-12-10 22:44   com/webshooter/client/WebPose.java
+     5327  2026-12-10 22:44   com/webshooter/client/WebShellRenderer.java
+     5260  2026-12-10 22:44   com/webshooter/client/WebShooterConfigScreen.java
+    17692  2026-12-10 22:44   com/webshooter/client/ClimbPhysics.java
+    10592  2026-12-10 22:44   com/webshooter/client/SpiderRig.java
+     7545  2026-12-10 22:44   com/webshooter/client/BridgeClient.java
+     1816  2026-12-10 22:44   com/webshooter/client/WebPoseApplier.java
+     6497  2026-12-10 22:44   com/webshooter/client/CocoonGeoRenderer.java
+     3304  2026-12-10 22:44   com/webshooter/client/SlingPhysics.java
+## /tmp/proj/build/libs/webshooter-0.11.12-sources.jar
+Archive:  /tmp/proj/build/libs/webshooter-0.11.12-sources.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     2508  2026-12-10 20:14   META-INF/MANIFEST.MF
-        0  2026-12-10 20:14   com/
-        0  2026-12-10 20:14   com/webshooter/
-        0  2026-12-10 20:14   com/webshooter/util/
-      532  2026-12-10 20:14   com/webshooter/util/WebArms.java
-     1465  2026-12-10 20:14   com/webshooter/util/ArmAlternator.java
-      885  2026-12-10 20:14   com/webshooter/util/RateLimiter.java
-     2337  2026-12-10 20:14   com/webshooter/util/ShooterHands.java
-     2178  2026-12-10 20:14   com/webshooter/util/WebOrigin.java
-     3340  2026-12-10 20:14   com/webshooter/util/AnchorFinder.java
-        0  2026-12-10 20:14   com/webshooter/net/
-     1047  2026-12-10 20:14   com/webshooter/net/WebStateS2CPayload.java
-     1037  2026-12-10 20:14   com/webshooter/net/ConfigSyncS2CPayload.java
-    12680  2026-12-10 20:14   com/webshooter/net/WebShooterNetworking.java
-      907  2026-12-10 20:14   com/webshooter/net/WebStateC2SPayload.java
-      789  2026-12-10 20:14   com/webshooter/net/DualAnchorC2SPayload.java
-     1118  2026-12-10 20:14   com/webshooter/net/AnchorData.java
-     1219  2026-12-10 20:14   com/webshooter/net/BridgeData.java
-     1116  2026-12-10 20:14   com/webshooter/net/CocoonPinS2CPayload.java
-     4395  2026-12-10 20:14   com/webshooter/net/BridgeNetworking.java
-      778  2026-12-10 20:14   com/webshooter/net/WebGrabC2SPayload.java
-      920  2026-12-10 20:14   com/webshooter/net/DualAnchorS2CPayload.java
-      806  2026-12-10 20:14   com/webshooter/net/BridgeCreateC2SPayload.java
-      926  2026-12-10 20:14   com/webshooter/net/BridgeSyncS2CPayload.java
-      781  2026-12-10 20:14   com/webshooter/net/CombatShotC2SPayload.java
-     1552  2026-12-10 20:14   com/webshooter/ModItems.java
-        0  2026-12-10 20:14   com/webshooter/state/
-## /tmp/proj/build/libs/webshooter-0.11.1.jar
-Archive:  /tmp/proj/build/libs/webshooter-0.11.1.jar
+     2713  2026-12-10 22:45   META-INF/MANIFEST.MF
+        0  2026-12-10 22:44   com/
+        0  2026-12-10 22:44   com/webshooter/
+        0  2026-12-10 22:44   com/webshooter/config/
+    25343  2026-12-10 22:44   com/webshooter/config/WebShooterConfig.java
+        0  2026-12-10 22:44   com/webshooter/util/
+     1465  2026-12-10 22:44   com/webshooter/util/ArmAlternator.java
+     3340  2026-12-10 22:44   com/webshooter/util/AnchorFinder.java
+     2178  2026-12-10 22:44   com/webshooter/util/WebOrigin.java
+      532  2026-12-10 22:44   com/webshooter/util/WebArms.java
+     2571  2026-12-10 22:44   com/webshooter/util/ShooterHands.java
+      885  2026-12-10 22:44   com/webshooter/util/RateLimiter.java
+     1552  2026-12-10 22:44   com/webshooter/ModItems.java
+        0  2026-12-10 22:44   com/webshooter/combat/
+    16008  2026-12-10 22:44   com/webshooter/combat/CombatManager.java
+        0  2026-12-10 22:44   com/webshooter/bridge/
+     3422  2026-12-10 22:44   com/webshooter/bridge/BridgeManager.java
+      925  2026-12-10 22:44   com/webshooter/WebShooterMod.java
+        0  2026-12-10 22:44   com/webshooter/entity/
+      873  2026-12-10 22:44   com/webshooter/entity/ModEntities.java
+     7965  2026-12-10 22:44   com/webshooter/entity/WebProjectileEntity.java
+        0  2026-12-10 22:44   com/webshooter/net/
+      789  2026-12-10 22:44   com/webshooter/net/DualAnchorC2SPayload.java
+      778  2026-12-10 22:44   com/webshooter/net/WebGrabC2SPayload.java
+     1219  2026-12-10 22:44   com/webshooter/net/BridgeData.java
+     1116  2026-12-10 22:44   com/webshooter/net/CocoonPinS2CPayload.java
+     4395  2026-12-10 22:44   com/webshooter/net/BridgeNetworking.java
+## /tmp/proj/build/libs/webshooter-0.11.12.jar
+Archive:  /tmp/proj/build/libs/webshooter-0.11.12.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     3052  1980-01-01 00:00   META-INF/MANIFEST.MF
+     3313  1980-01-01 00:00   META-INF/MANIFEST.MF
         0  1980-01-01 00:00   META-INF/
         0  1980-01-01 00:00   assets/
         0  1980-01-01 00:00   assets/webshooter/
@@ -373,7 +379,7 @@ Archive:  /tmp/proj/build/libs/webshooter-0.11.1.jar
         0  1980-01-01 00:00   assets/webshooter/models/item/
      1216  1980-01-01 00:00   assets/webshooter/models/item/web_cocoon.json
      6606  1980-01-01 00:00   assets/webshooter/models/item/web_shooter.json
-     2311  1980-01-01 00:00   assets/webshooter/sounds.json
+     2287  1980-01-01 00:00   assets/webshooter/sounds.json
         0  1980-01-01 00:00   assets/webshooter/sounds/
         0  1980-01-01 00:00   assets/webshooter/sounds/sfx/
      9424  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_1.ogg
