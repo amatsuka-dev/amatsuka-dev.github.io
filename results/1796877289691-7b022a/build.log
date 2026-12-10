@@ -1,0 +1,534 @@
+
+Welcome to Gradle 8.12.1!
+
+Here are the highlights of this release:
+ - Enhanced error and warning reporting with the Problems API
+ - File-system watching support on Alpine Linux
+ - Build and test Swift 6 libraries and apps
+
+For more details see https://docs.gradle.org/8.12.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
+
+> Task :compileJava
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:4: error: package com.webshooter.mixin does not exist
+import com.webshooter.mixin.ServerPlayNetworkHandlerAccessor;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:5: error: package com.webshooter.state does not exist
+import com.webshooter.state.PlayerWebStates;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:6: error: package com.webshooter.state does not exist
+import com.webshooter.state.WebState;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:7: error: cannot find symbol
+import com.webshooter.util.ArmAlternator;
+                          ^
+  symbol:   class ArmAlternator
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:8: error: cannot find symbol
+import com.webshooter.util.ShooterHands;
+                          ^
+  symbol:   class ShooterHands
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:9: error: cannot find symbol
+import com.webshooter.util.WebArms;
+                          ^
+  symbol:   class WebArms
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:85: error: cannot find symbol
+    private static void onClientState(ServerPlayerEntity player, WebStateC2SPayload payload) {
+                                                                 ^
+  symbol:   class WebStateC2SPayload
+  location: class WebShooterNetworking
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:114: error: cannot find symbol
+    private static boolean anchorIsPlausible(ServerPlayerEntity p, AnchorData a, boolean checkLineOfSight) {
+                                                                   ^
+  symbol:   class AnchorData
+  location: class WebShooterNetworking
+/tmp/proj/src/main/java/com/webshooter/config/WebShooterConfig.java:5: error: cannot find symbol
+import com.webshooter.WebShooterMod;
+                     ^
+  symbol:   class WebShooterMod
+  location: package com.webshooter
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:183: error: cannot find symbol
+    public static void applyAndBroadcast(ServerPlayerEntity p, WebState state, Arm arm,
+                                                               ^
+  symbol:   class WebState
+  location: class WebShooterNetworking
+/tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:184: error: cannot find symbol
+                                         AnchorData anchor, boolean includeSelf) {
+                                         ^
+  symbol:   class AnchorData
+  location: class WebShooterNetworking
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:4: error: package com.webshooter.effect does not exist
+import com.webshooter.effect.ModEffects;
+                            ^
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:5: error: package com.webshooter.entity does not exist
+import com.webshooter.entity.ModEntities;
+                            ^
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:6: error: package com.webshooter.entity does not exist
+import com.webshooter.entity.WebProjectileEntity;
+                            ^
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:7: error: cannot find symbol
+import com.webshooter.net.AnchorData;
+                         ^
+  symbol:   class AnchorData
+  location: package com.webshooter.net
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:8: error: cannot find symbol
+import com.webshooter.net.CocoonPinS2CPayload;
+                         ^
+  symbol:   class CocoonPinS2CPayload
+  location: package com.webshooter.net
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:10: error: package com.webshooter.state does not exist
+import com.webshooter.state.PlayerWebStates;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:11: error: package com.webshooter.state does not exist
+import com.webshooter.state.WebState;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:12: error: cannot find symbol
+import com.webshooter.util.ArmAlternator;
+                          ^
+  symbol:   class ArmAlternator
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:13: error: cannot find symbol
+import com.webshooter.util.ShooterHands;
+                          ^
+  symbol:   class ShooterHands
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:14: error: cannot find symbol
+import com.webshooter.util.WebArms;
+                          ^
+  symbol:   class WebArms
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:15: error: cannot find symbol
+import com.webshooter.util.WebOrigin;
+                          ^
+  symbol:   class WebOrigin
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:129: error: cannot find symbol
+    public static void onHit(WebProjectileEntity proj, LivingEntity target) {
+                             ^
+  symbol:   class WebProjectileEntity
+  location: class CombatManager
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:4: error: cannot find symbol
+import com.webshooter.net.AnchorData;
+                         ^
+  symbol:   class AnchorData
+  location: package com.webshooter.net
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:5: error: cannot find symbol
+import com.webshooter.net.WebStateC2SPayload;
+                         ^
+  symbol:   class WebStateC2SPayload
+  location: package com.webshooter.net
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:6: error: cannot find symbol
+import com.webshooter.net.WebStateS2CPayload;
+                         ^
+  symbol:   class WebStateS2CPayload
+  location: package com.webshooter.net
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:7: error: package com.webshooter.state does not exist
+import com.webshooter.state.PlayerWebStates;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:8: error: package com.webshooter.state does not exist
+import com.webshooter.state.WebState;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:9: error: cannot find symbol
+import com.webshooter.util.AnchorFinder;
+                          ^
+  symbol:   class AnchorFinder
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:10: error: cannot find symbol
+import com.webshooter.util.ArmAlternator;
+                          ^
+  symbol:   class ArmAlternator
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:11: error: cannot find symbol
+import com.webshooter.util.ShooterHands;
+                          ^
+  symbol:   class ShooterHands
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:12: error: cannot find symbol
+import com.webshooter.util.WebArms;
+                          ^
+  symbol:   class WebArms
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:13: error: cannot find symbol
+import com.webshooter.util.WebOrigin;
+                          ^
+  symbol:   class WebOrigin
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:171: error: package PlayerWebStates does not exist
+    private static boolean isZipMode(PlayerWebStates.Entry mine) {
+                                                    ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:182: error: package PlayerWebStates does not exist
+    private static void release(PlayerWebStates.Entry mine) {
+                                               ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:189: error: package PlayerWebStates does not exist
+                                 PlayerWebStates.Entry mine, WebShooterConfig cfg) {
+                                                ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:222: error: package PlayerWebStates does not exist
+                                 PlayerWebStates.Entry mine, WebShooterConfig cfg) {
+                                                ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:259: error: package PlayerWebStates does not exist
+                                  PlayerWebStates.Entry mine, WebShooterConfig cfg) {
+                                                 ^
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:269: error: cannot find symbol
+    private static void send(WebState state, Arm arm, AnchorData anchor) {
+                             ^
+  symbol:   class WebState
+  location: class ClientWebController
+/tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:269: error: cannot find symbol
+    private static void send(WebState state, Arm arm, AnchorData anchor) {
+                                                      ^
+  symbol:   class AnchorData
+  location: class ClientWebController
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:6: error: package com.webshooter.state does not exist
+import com.webshooter.state.PlayerWebStates;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:7: error: package com.webshooter.state does not exist
+import com.webshooter.state.WebState;
+                           ^
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:8: error: cannot find symbol
+import com.webshooter.util.AnchorFinder;
+                          ^
+  symbol:   class AnchorFinder
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:9: error: cannot find symbol
+import com.webshooter.util.ShooterHands;
+                          ^
+  symbol:   class ShooterHands
+  location: package com.webshooter.util
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:40: error: cannot find symbol
+    private static final Map<UUID, WebState> LAST = new HashMap<>();
+                                   ^
+  symbol:   class WebState
+  location: class PolishClient
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:98: error: package PlayerWebStates does not exist
+    private static void onChange(MinecraftClient mc, PlayerEntity p, PlayerWebStates.Entry e,
+                                                                                    ^
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:99: error: cannot find symbol
+                                 WebState prev, WebState now) {
+                                 ^
+  symbol:   class WebState
+  location: class PolishClient
+/tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:99: error: cannot find symbol
+                                 WebState prev, WebState now) {
+                                                ^
+  symbol:   class WebState
+  location: class PolishClient
+/tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:3: error: package com.terraformersmc.modmenu.api does not exist
+import com.terraformersmc.modmenu.api.ConfigScreenFactory;
+                                     ^
+/tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:4: error: package com.terraformersmc.modmenu.api does not exist
+import com.terraformersmc.modmenu.api.ModMenuApi;
+                                     ^
+/tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:12: error: cannot find symbol
+public class ModMenuIntegration implements ModMenuApi {
+                                           ^
+  symbol: class ModMenuApi
+/tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:14: error: cannot find symbol
+    public ConfigScreenFactory<?> getModConfigScreenFactory() {
+           ^
+  symbol:   class ConfigScreenFactory
+  location: class ModMenuIntegration
+52 errors
+
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796877319498.json
+
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:4: error: package com.webshooter.mixin does not exist
+  import com.webshooter.mixin.ServerPlayNetworkHandlerAccessor;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:5: error: package com.webshooter.state does not exist
+  import com.webshooter.state.PlayerWebStates;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:6: error: package com.webshooter.state does not exist
+  import com.webshooter.state.WebState;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:7: error: cannot find symbol
+  import com.webshooter.util.ArmAlternator;
+                            ^
+    symbol:   class ArmAlternator
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:8: error: cannot find symbol
+  import com.webshooter.util.ShooterHands;
+                            ^
+    symbol:   class ShooterHands
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:9: error: cannot find symbol
+  import com.webshooter.util.WebArms;
+                            ^
+    symbol:   class WebArms
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:85: error: cannot find symbol
+      private static void onClientState(ServerPlayerEntity player, WebStateC2SPayload payload) {
+                                                                   ^
+    symbol:   class WebStateC2SPayload
+    location: class WebShooterNetworking
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:114: error: cannot find symbol
+      private static boolean anchorIsPlausible(ServerPlayerEntity p, AnchorData a, boolean checkLineOfSight) {
+                                                                     ^
+    symbol:   class AnchorData
+    location: class WebShooterNetworking
+  /tmp/proj/src/main/java/com/webshooter/config/WebShooterConfig.java:5: error: cannot find symbol
+  import com.webshooter.WebShooterMod;
+                       ^
+    symbol:   class WebShooterMod
+    location: package com.webshooter
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:183: error: cannot find symbol
+      public static void applyAndBroadcast(ServerPlayerEntity p, WebState state, Arm arm,
+                                                                 ^
+    symbol:   class WebState
+    location: class WebShooterNetworking
+  /tmp/proj/src/main/java/com/webshooter/net/WebShooterNetworking.java:184: error: cannot find symbol
+                                           AnchorData anchor, boolean includeSelf) {
+                                           ^
+    symbol:   class AnchorData
+    location: class WebShooterNetworking
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:4: error: package com.webshooter.effect does not exist
+  import com.webshooter.effect.ModEffects;
+                              ^
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:5: error: package com.webshooter.entity does not exist
+  import com.webshooter.entity.ModEntities;
+                              ^
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:6: error: package com.webshooter.entity does not exist
+  import com.webshooter.entity.WebProjectileEntity;
+                              ^
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:7: error: cannot find symbol
+  import com.webshooter.net.AnchorData;
+                           ^
+    symbol:   class AnchorData
+    location: package com.webshooter.net
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:8: error: cannot find symbol
+  import com.webshooter.net.CocoonPinS2CPayload;
+                           ^
+    symbol:   class CocoonPinS2CPayload
+    location: package com.webshooter.net
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:10: error: package com.webshooter.state does not exist
+  import com.webshooter.state.PlayerWebStates;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:11: error: package com.webshooter.state does not exist
+  import com.webshooter.state.WebState;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:12: error: cannot find symbol
+  import com.webshooter.util.ArmAlternator;
+                            ^
+    symbol:   class ArmAlternator
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:13: error: cannot find symbol
+  import com.webshooter.util.ShooterHands;
+                            ^
+    symbol:   class ShooterHands
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:14: error: cannot find symbol
+  import com.webshooter.util.WebArms;
+                            ^
+    symbol:   class WebArms
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:15: error: cannot find symbol
+  import com.webshooter.util.WebOrigin;
+                            ^
+    symbol:   class WebOrigin
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/combat/CombatManager.java:129: error: cannot find symbol
+      public static void onHit(WebProjectileEntity proj, LivingEntity target) {
+                               ^
+    symbol:   class WebProjectileEntity
+    location: class CombatManager
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:4: error: cannot find symbol
+  import com.webshooter.net.AnchorData;
+                           ^
+    symbol:   class AnchorData
+    location: package com.webshooter.net
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:5: error: cannot find symbol
+  import com.webshooter.net.WebStateC2SPayload;
+                           ^
+    symbol:   class WebStateC2SPayload
+    location: package com.webshooter.net
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:6: error: cannot find symbol
+  import com.webshooter.net.WebStateS2CPayload;
+                           ^
+    symbol:   class WebStateS2CPayload
+    location: package com.webshooter.net
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:7: error: package com.webshooter.state does not exist
+  import com.webshooter.state.PlayerWebStates;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:8: error: package com.webshooter.state does not exist
+  import com.webshooter.state.WebState;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:9: error: cannot find symbol
+  import com.webshooter.util.AnchorFinder;
+                            ^
+    symbol:   class AnchorFinder
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:10: error: cannot find symbol
+  import com.webshooter.util.ArmAlternator;
+                            ^
+    symbol:   class ArmAlternator
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:11: error: cannot find symbol
+  import com.webshooter.util.ShooterHands;
+                            ^
+    symbol:   class ShooterHands
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:12: error: cannot find symbol
+  import com.webshooter.util.WebArms;
+                            ^
+    symbol:   class WebArms
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:13: error: cannot find symbol
+  import com.webshooter.util.WebOrigin;
+                            ^
+    symbol:   class WebOrigin
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:171: error: package PlayerWebStates does not exist
+      private static boolean isZipMode(PlayerWebStates.Entry mine) {
+                                                      ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:182: error: package PlayerWebStates does not exist
+      private static void release(PlayerWebStates.Entry mine) {
+                                                 ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:189: error: package PlayerWebStates does not exist
+                                   PlayerWebStates.Entry mine, WebShooterConfig cfg) {
+                                                  ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:222: error: package PlayerWebStates does not exist
+                                   PlayerWebStates.Entry mine, WebShooterConfig cfg) {
+                                                  ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:259: error: package PlayerWebStates does not exist
+                                    PlayerWebStates.Entry mine, WebShooterConfig cfg) {
+                                                   ^
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:269: error: cannot find symbol
+      private static void send(WebState state, Arm arm, AnchorData anchor) {
+                               ^
+    symbol:   class WebState
+    location: class ClientWebController
+  /tmp/proj/src/main/java/com/webshooter/client/ClientWebController.java:269: error: cannot find symbol
+      private static void send(WebState state, Arm arm, AnchorData anchor) {
+                                                        ^
+    symbol:   class AnchorData
+    location: class ClientWebController
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:6: error: package com.webshooter.state does not exist
+  import com.webshooter.state.PlayerWebStates;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:7: error: package com.webshooter.state does not exist
+  import com.webshooter.state.WebState;
+                             ^
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:8: error: cannot find symbol
+  import com.webshooter.util.AnchorFinder;
+                            ^
+    symbol:   class AnchorFinder
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:9: error: cannot find symbol
+  import com.webshooter.util.ShooterHands;
+                            ^
+    symbol:   class ShooterHands
+    location: package com.webshooter.util
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:40: error: cannot find symbol
+      private static final Map<UUID, WebState> LAST = new HashMap<>();
+                                     ^
+    symbol:   class WebState
+    location: class PolishClient
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:98: error: package PlayerWebStates does not exist
+      private static void onChange(MinecraftClient mc, PlayerEntity p, PlayerWebStates.Entry e,
+                                                                                      ^
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:99: error: cannot find symbol
+                                   WebState prev, WebState now) {
+                                   ^
+    symbol:   class WebState
+    location: class PolishClient
+  /tmp/proj/src/main/java/com/webshooter/client/PolishClient.java:99: error: cannot find symbol
+                                   WebState prev, WebState now) {
+                                                  ^
+    symbol:   class WebState
+    location: class PolishClient
+  /tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:3: error: package com.terraformersmc.modmenu.api does not exist
+  import com.terraformersmc.modmenu.api.ConfigScreenFactory;
+                                       ^
+  /tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:4: error: package com.terraformersmc.modmenu.api does not exist
+  import com.terraformersmc.modmenu.api.ModMenuApi;
+                                       ^
+  /tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:12: error: cannot find symbol
+  public class ModMenuIntegration implements ModMenuApi {
+                                             ^
+    symbol: class ModMenuApi
+  /tmp/proj/src/main/java/com/webshooter/client/ModMenuIntegration.java:14: error: cannot find symbol
+      public ConfigScreenFactory<?> getModConfigScreenFactory() {
+             ^
+    symbol:   class ConfigScreenFactory
+    location: class ModMenuIntegration
+  52 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 55s
+1 actionable task: 1 executed
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./build.gradle
+./gradle.properties
+./settings.gradle
+./src/main/java/com/webshooter/client/ClientWebController.java
+./src/main/java/com/webshooter/client/CocoonStrandRenderer.java
+./src/main/java/com/webshooter/client/ModMenuIntegration.java
+./src/main/java/com/webshooter/client/PolishClient.java
+./src/main/java/com/webshooter/client/WebShooterConfigScreen.java
+./src/main/java/com/webshooter/combat/CombatManager.java
+./src/main/java/com/webshooter/config/WebShooterConfig.java
+./src/main/java/com/webshooter/net/ConfigSyncS2CPayload.java
+./src/main/java/com/webshooter/net/WebShooterNetworking.java
+./src/main/java/com/webshooter/sound/ModSounds.java
+./src/main/java/com/webshooter/util/RateLimiter.java
+./src/main/resources/assets/webshooter/sounds.json
+./src/main/resources/fabric.mod.json
+--- build.gradle ---
+plugins {
+	id 'fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.encoding = "UTF-8"
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.toVersion(21)
+	targetCompatibility = JavaVersion.toVersion(21)
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+--- .jar generados ---
+===== FIN DIAGNOSTICO =====
