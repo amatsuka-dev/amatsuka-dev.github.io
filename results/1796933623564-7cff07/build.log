@@ -1,0 +1,391 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
+
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :compileClientJava
+> Task :processClientResources
+> Task :jar
+> Task :clientClasses
+> Task :compileTestJava NO-SOURCE
+> Task :processIncludeJars
+> Task :sourcesJar
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :validateAccessWidener NO-SOURCE
+> Task :check UP-TO-DATE
+> Task :remapJar
+> Task :remapSourcesJar
+> Task :assemble
+> Task :build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796933657309.json
+
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 33s
+9 actionable tasks: 9 executed
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./.gitignore
+./LEEME_PROYECTO.txt
+./PLAN_PASOS.txt
+./PRUEBAS_0.10.1.txt
+./PRUEBAS_0.11.1.txt
+./PRUEBAS_0.11.1_fixed.txt
+./PRUEBAS_0.8.1.txt
+./PRUEBAS_0.9.0.txt
+./PRUEBAS_0.9.1.txt
+./PRUEBAS_0.9.2.txt
+./PRUEBAS_0.9.3.txt
+./PRUEBAS_0.9.4.txt
+./PRUEBAS_0.9.5.txt
+./PRUEBAS_0.9.6.txt
+./PRUEBAS_0.9.7.txt
+./PRUEBAS_0.9.8.txt
+./PRUEBAS_0.9.9.txt
+./README.md
+./build.gradle
+./docs/MODULOS.md
+./docs/SPEC.md
+./gradle.properties
+./optional/ModMenuIntegration.java
+./settings.gradle
+./src/client/java/com/webshooter/client/BridgeClient.java
+./src/client/java/com/webshooter/client/BridgePhysics.java
+./src/client/java/com/webshooter/client/CameraFx.java
+./src/client/java/com/webshooter/client/ClientWebController.java
+./src/client/java/com/webshooter/client/ClimbPhysics.java
+./src/client/java/com/webshooter/client/CocoonFeatureRenderer.java
+./src/client/java/com/webshooter/client/CocoonStrandRenderer.java
+./src/client/java/com/webshooter/client/CombatClient.java
+./src/client/java/com/webshooter/client/DivePhysics.java
+./src/client/java/com/webshooter/client/FirstPersonArm.java
+./src/client/java/com/webshooter/client/KeyShare.java
+./src/client/java/com/webshooter/client/PolishClient.java
+./src/client/java/com/webshooter/client/SlingPhysics.java
+./src/client/java/com/webshooter/client/SpiderRig.java
+./src/client/java/com/webshooter/client/SwingAssist.java
+./src/client/java/com/webshooter/client/SwingPhysics.java
+./src/client/java/com/webshooter/client/WebAnimator.java
+./src/client/java/com/webshooter/client/WebHoldSound.java
+./src/client/java/com/webshooter/client/WebPose.java
+./src/client/java/com/webshooter/client/WebPoseApplier.java
+./src/client/java/com/webshooter/client/WebProjectileRenderer.java
+./src/client/java/com/webshooter/client/WebRenderer.java
+./src/client/java/com/webshooter/client/WebRope.java
+./src/client/java/com/webshooter/client/WebShooterClient.java
+./src/client/java/com/webshooter/client/WebShooterConfigScreen.java
+./src/client/java/com/webshooter/client/WebShooterOptionsScreen.java
+./src/client/java/com/webshooter/client/WindSound.java
+./src/client/java/com/webshooter/client/ZipPhysics.java
+./src/client/java/com/webshooter/client/mixin/CameraMixin.java
+./src/client/java/com/webshooter/client/mixin/EntityLookMixin.java
+./src/client/java/com/webshooter/client/mixin/GameRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/HeldItemFeatureRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/HeldItemRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/ItemRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/KeyBindingAccessor.java
+./src/client/java/com/webshooter/client/mixin/KeyboardInputMixin.java
+./src/client/java/com/webshooter/client/mixin/MinecraftClientMixin.java
+./src/client/java/com/webshooter/client/mixin/OptionsScreenMixin.java
+./src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java
+./src/client/java/com/webshooter/client/mixin/PlayerEntityRendererMixin.java
+./src/client/resources/assets/webshooter/spider/capullo_spider_web.geo.json
+./src/client/resources/assets/webshooter/spider/spider_person.animation.json
+./src/client/resources/assets/webshooter/spider/spider_person.geo.json
+./src/client/resources/webshooter.client.mixins.json
+./src/main/java/com/webshooter/ModItems.java
+./src/main/java/com/webshooter/WebShooterMod.java
+./src/main/java/com/webshooter/bridge/BridgeManager.java
+./src/main/java/com/webshooter/combat/CombatManager.java
+./src/main/java/com/webshooter/config/WebShooterConfig.java
+./src/main/java/com/webshooter/effect/ModEffects.java
+./src/main/java/com/webshooter/effect/WebbedStatusEffect.java
+./src/main/java/com/webshooter/entity/ModEntities.java
+./src/main/java/com/webshooter/entity/WebProjectileEntity.java
+./src/main/java/com/webshooter/item/WebShooterItem.java
+./src/main/java/com/webshooter/mixin/ServerPlayNetworkHandlerAccessor.java
+./src/main/java/com/webshooter/net/AnchorData.java
+./src/main/java/com/webshooter/net/BridgeCreateC2SPayload.java
+./src/main/java/com/webshooter/net/BridgeData.java
+./src/main/java/com/webshooter/net/BridgeNetworking.java
+./src/main/java/com/webshooter/net/BridgeSyncS2CPayload.java
+./src/main/java/com/webshooter/net/CocoonPinS2CPayload.java
+./src/main/java/com/webshooter/net/CombatShotC2SPayload.java
+./src/main/java/com/webshooter/net/ConfigSyncS2CPayload.java
+./src/main/java/com/webshooter/net/DualAnchorC2SPayload.java
+./src/main/java/com/webshooter/net/DualAnchorS2CPayload.java
+./src/main/java/com/webshooter/net/WebGrabC2SPayload.java
+./src/main/java/com/webshooter/net/WebShooterNetworking.java
+./src/main/java/com/webshooter/net/WebStateC2SPayload.java
+./src/main/java/com/webshooter/net/WebStateS2CPayload.java
+./src/main/java/com/webshooter/sound/ModSounds.java
+./src/main/java/com/webshooter/state/PlayerWebStates.java
+./src/main/java/com/webshooter/state/WebState.java
+./src/main/java/com/webshooter/util/AnchorFinder.java
+./src/main/java/com/webshooter/util/ArmAlternator.java
+./src/main/java/com/webshooter/util/RateLimiter.java
+./src/main/java/com/webshooter/util/ShooterHands.java
+./src/main/java/com/webshooter/util/WebArms.java
+./src/main/java/com/webshooter/util/WebOrigin.java
+./src/main/resources/assets/webshooter/lang/en_us.json
+./src/main/resources/assets/webshooter/lang/es_es.json
+./src/main/resources/assets/webshooter/lang/es_mx.json
+./src/main/resources/assets/webshooter/models/item/web_cocoon.json
+./src/main/resources/assets/webshooter/models/item/web_shooter.json
+./src/main/resources/assets/webshooter/sounds.json
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_1.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_2.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_3.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_4.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_5.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_6.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/sostener_web.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_1.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_2.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_3.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_4.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_5.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_6.ogg
+./src/main/resources/assets/webshooter/textures/entity/web_layer/full_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_layer/low_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_layer/medium_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_layer/ultralow_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_strand.png
+./src/main/resources/assets/webshooter/textures/item/web_cocoon.png
+./src/main/resources/assets/webshooter/textures/item/web_shooter_clasic.png
+./src/main/resources/assets/webshooter/textures/item/web_tip.png
+./src/main/resources/assets/webshooter/textures/mob_effect/webbed.png
+./src/main/resources/fabric.mod.json
+./src/main/resources/webshooter.mixins.json
+--- build.gradle ---
+plugins {
+	id 'fabric-loom' version '1.9-SNAPSHOT'
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	mavenCentral()
+}
+
+loom {
+	// Código de cliente en src/client, común en src/main.
+	splitEnvironmentSourceSets()
+
+	mods {
+		"webshooter" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+// Loom no expande ${version} por sí solo en fabric.mod.json; lo hacemos aquí para que
+// el jar muestre la versión real (tomada de gradle.properties -> mod_version).
+processResources {
+	inputs.property "version", project.version
+	filesMatching("fabric.mod.json") {
+		expand "version": project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.encoding = "UTF-8"
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.toVersion(21)
+	targetCompatibility = JavaVersion.toVersion(21)
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+build/resources/client/assets/webshooter/spider/capullo_spider_web.geo.json
+build/resources/client/assets/webshooter/spider/spider_person.animation.json
+build/resources/client/assets/webshooter/spider/spider_person.geo.json
+build/resources/client/webshooter.client.mixins.json
+build/resources/main/assets/webshooter/lang/en_us.json
+build/resources/main/assets/webshooter/lang/es_es.json
+build/resources/main/assets/webshooter/lang/es_mx.json
+build/resources/main/assets/webshooter/models/item/web_cocoon.json
+build/resources/main/assets/webshooter/models/item/web_shooter.json
+build/resources/main/assets/webshooter/sounds.json
+build/resources/main/assets/webshooter/sounds/sfx/shoot_1.ogg
+build/resources/main/assets/webshooter/sounds/sfx/shoot_2.ogg
+build/resources/main/assets/webshooter/sounds/sfx/shoot_3.ogg
+build/resources/main/assets/webshooter/sounds/sfx/shoot_4.ogg
+build/resources/main/assets/webshooter/sounds/sfx/shoot_5.ogg
+build/resources/main/assets/webshooter/sounds/sfx/shoot_6.ogg
+build/resources/main/assets/webshooter/sounds/sfx/sostener_web.ogg
+build/resources/main/assets/webshooter/sounds/sfx/speed_web_1.ogg
+build/resources/main/assets/webshooter/sounds/sfx/speed_web_2.ogg
+build/resources/main/assets/webshooter/sounds/sfx/speed_web_3.ogg
+build/resources/main/assets/webshooter/sounds/sfx/speed_web_4.ogg
+build/resources/main/assets/webshooter/sounds/sfx/speed_web_5.ogg
+build/resources/main/assets/webshooter/sounds/sfx/speed_web_6.ogg
+build/resources/main/assets/webshooter/textures/entity/web_layer/full_web.png
+build/resources/main/assets/webshooter/textures/entity/web_layer/low_web.png
+build/resources/main/assets/webshooter/textures/entity/web_layer/medium_web.png
+build/resources/main/assets/webshooter/textures/entity/web_layer/ultralow_web.png
+build/resources/main/assets/webshooter/textures/entity/web_strand.png
+build/resources/main/assets/webshooter/textures/item/web_cocoon.png
+build/resources/main/assets/webshooter/textures/item/web_shooter_clasic.png
+build/resources/main/assets/webshooter/textures/item/web_tip.png
+build/resources/main/assets/webshooter/textures/mob_effect/webbed.png
+build/resources/main/fabric.mod.json
+build/resources/main/webshooter.mixins.json
+--- .jar generados ---
+## /tmp/proj/build/devlibs/webshooter-0.11.1-dev.jar
+Archive:  /tmp/proj/build/devlibs/webshooter-0.11.1-dev.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-10 20:14   META-INF/
+       25  2026-12-10 20:14   META-INF/MANIFEST.MF
+        0  2026-12-10 20:14   com/
+        0  2026-12-10 20:14   com/webshooter/
+        0  2026-12-10 20:14   com/webshooter/util/
+     1811  2026-12-10 20:14   com/webshooter/util/AnchorFinder$Result.class
+      694  2026-12-10 20:14   com/webshooter/util/WebArms.class
+     2489  2026-12-10 20:14   com/webshooter/util/WebOrigin.class
+     3019  2026-12-10 20:14   com/webshooter/util/RateLimiter.class
+     2544  2026-12-10 20:14   com/webshooter/util/ShooterHands.class
+     5120  2026-12-10 20:14   com/webshooter/util/AnchorFinder.class
+     2054  2026-12-10 20:14   com/webshooter/util/ArmAlternator.class
+        0  2026-12-10 20:14   com/webshooter/net/
+     4570  2026-12-10 20:14   com/webshooter/net/WebStateS2CPayload.class
+     9815  2026-12-10 20:14   com/webshooter/net/BridgeNetworking.class
+     4128  2026-12-10 20:14   com/webshooter/net/WebStateC2SPayload.class
+     4929  2026-12-10 20:14   com/webshooter/net/BridgeData.class
+     3777  2026-12-10 20:14   com/webshooter/net/BridgeCreateC2SPayload.class
+     4228  2026-12-10 20:14   com/webshooter/net/BridgeSyncS2CPayload.class
+     3378  2026-12-10 20:14   com/webshooter/net/DualAnchorC2SPayload.class
+     4066  2026-12-10 20:14   com/webshooter/net/ConfigSyncS2CPayload.class
+     3281  2026-12-10 20:14   com/webshooter/net/CombatShotC2SPayload.class
+    16541  2026-12-10 20:14   com/webshooter/net/WebShooterNetworking.class
+     4180  2026-12-10 20:14   com/webshooter/net/AnchorData.class
+     3248  2026-12-10 20:14   com/webshooter/net/WebGrabC2SPayload.class
+     4622  2026-12-10 20:14   com/webshooter/net/CocoonPinS2CPayload.class
+     3909  2026-12-10 20:14   com/webshooter/net/DualAnchorS2CPayload.class
+## /tmp/proj/build/devlibs/webshooter-0.11.1-sources.jar
+Archive:  /tmp/proj/build/devlibs/webshooter-0.11.1-sources.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-10 20:14   META-INF/
+       25  2026-12-10 20:14   META-INF/MANIFEST.MF
+        0  2026-12-10 20:13   assets/
+        0  2026-12-10 20:13   assets/webshooter/
+        0  2026-12-10 20:13   assets/webshooter/spider/
+     6789  2026-12-10 20:13   assets/webshooter/spider/capullo_spider_web.geo.json
+     2385  2026-12-10 20:13   assets/webshooter/spider/spider_person.geo.json
+   167010  2026-12-10 20:13   assets/webshooter/spider/spider_person.animation.json
+      487  2026-12-10 20:13   webshooter.client.mixins.json
+        0  2026-12-10 20:13   com/
+        0  2026-12-10 20:13   com/webshooter/
+        0  2026-12-10 20:13   com/webshooter/client/
+     2336  2026-12-10 20:13   com/webshooter/client/BridgePhysics.java
+    34382  2026-12-10 20:13   com/webshooter/client/ClientWebController.java
+     3125  2026-12-10 20:13   com/webshooter/client/CocoonStrandRenderer.java
+     6590  2026-12-10 20:13   com/webshooter/client/PolishClient.java
+     1985  2026-12-10 20:13   com/webshooter/client/WebProjectileRenderer.java
+     7688  2026-12-10 20:13   com/webshooter/client/WebRope.java
+     7994  2026-12-10 20:13   com/webshooter/client/ZipPhysics.java
+      462  2026-12-10 20:13   com/webshooter/client/WebShooterClient.java
+     3533  2026-12-10 20:13   com/webshooter/client/DivePhysics.java
+     2381  2026-12-10 20:13   com/webshooter/client/WebShooterOptionsScreen.java
+     6604  2026-12-10 20:13   com/webshooter/client/WebRenderer.java
+    12562  2026-12-10 20:13   com/webshooter/client/SwingPhysics.java
+    10592  2026-12-10 20:13   com/webshooter/client/SpiderRig.java
+     5202  2026-12-10 20:13   com/webshooter/client/CombatClient.java
+    17530  2026-12-10 20:13   com/webshooter/client/ClimbPhysics.java
+## /tmp/proj/build/libs/webshooter-0.11.1-sources.jar
+Archive:  /tmp/proj/build/libs/webshooter-0.11.1-sources.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     2508  2026-12-10 20:14   META-INF/MANIFEST.MF
+        0  2026-12-10 20:14   com/
+        0  2026-12-10 20:14   com/webshooter/
+        0  2026-12-10 20:14   com/webshooter/util/
+      532  2026-12-10 20:14   com/webshooter/util/WebArms.java
+     1465  2026-12-10 20:14   com/webshooter/util/ArmAlternator.java
+      885  2026-12-10 20:14   com/webshooter/util/RateLimiter.java
+     2337  2026-12-10 20:14   com/webshooter/util/ShooterHands.java
+     2178  2026-12-10 20:14   com/webshooter/util/WebOrigin.java
+     3340  2026-12-10 20:14   com/webshooter/util/AnchorFinder.java
+        0  2026-12-10 20:14   com/webshooter/net/
+     1047  2026-12-10 20:14   com/webshooter/net/WebStateS2CPayload.java
+     1037  2026-12-10 20:14   com/webshooter/net/ConfigSyncS2CPayload.java
+    12680  2026-12-10 20:14   com/webshooter/net/WebShooterNetworking.java
+      907  2026-12-10 20:14   com/webshooter/net/WebStateC2SPayload.java
+      789  2026-12-10 20:14   com/webshooter/net/DualAnchorC2SPayload.java
+     1118  2026-12-10 20:14   com/webshooter/net/AnchorData.java
+     1219  2026-12-10 20:14   com/webshooter/net/BridgeData.java
+     1116  2026-12-10 20:14   com/webshooter/net/CocoonPinS2CPayload.java
+     4395  2026-12-10 20:14   com/webshooter/net/BridgeNetworking.java
+      778  2026-12-10 20:14   com/webshooter/net/WebGrabC2SPayload.java
+      920  2026-12-10 20:14   com/webshooter/net/DualAnchorS2CPayload.java
+      806  2026-12-10 20:14   com/webshooter/net/BridgeCreateC2SPayload.java
+      926  2026-12-10 20:14   com/webshooter/net/BridgeSyncS2CPayload.java
+      781  2026-12-10 20:14   com/webshooter/net/CombatShotC2SPayload.java
+     1552  2026-12-10 20:14   com/webshooter/ModItems.java
+        0  2026-12-10 20:14   com/webshooter/state/
+## /tmp/proj/build/libs/webshooter-0.11.1.jar
+Archive:  /tmp/proj/build/libs/webshooter-0.11.1.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     3052  1980-01-01 00:00   META-INF/MANIFEST.MF
+        0  1980-01-01 00:00   META-INF/
+        0  1980-01-01 00:00   assets/
+        0  1980-01-01 00:00   assets/webshooter/
+        0  1980-01-01 00:00   assets/webshooter/lang/
+     2464  1980-01-01 00:00   assets/webshooter/lang/en_us.json
+     2686  1980-01-01 00:00   assets/webshooter/lang/es_es.json
+     2686  1980-01-01 00:00   assets/webshooter/lang/es_mx.json
+        0  1980-01-01 00:00   assets/webshooter/models/
+        0  1980-01-01 00:00   assets/webshooter/models/item/
+     1216  1980-01-01 00:00   assets/webshooter/models/item/web_cocoon.json
+     6606  1980-01-01 00:00   assets/webshooter/models/item/web_shooter.json
+     2311  1980-01-01 00:00   assets/webshooter/sounds.json
+        0  1980-01-01 00:00   assets/webshooter/sounds/
+        0  1980-01-01 00:00   assets/webshooter/sounds/sfx/
+     9424  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_1.ogg
+     7890  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_2.ogg
+    10026  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_3.ogg
+     7751  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_4.ogg
+    10081  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_5.ogg
+     9294  1980-01-01 00:00   assets/webshooter/sounds/sfx/shoot_6.ogg
+   120972  1980-01-01 00:00   assets/webshooter/sounds/sfx/sostener_web.ogg
+    10095  1980-01-01 00:00   assets/webshooter/sounds/sfx/speed_web_1.ogg
+     9148  1980-01-01 00:00   assets/webshooter/sounds/sfx/speed_web_2.ogg
+     9383  1980-01-01 00:00   assets/webshooter/sounds/sfx/speed_web_3.ogg
+    10370  1980-01-01 00:00   assets/webshooter/sounds/sfx/speed_web_4.ogg
+    10280  1980-01-01 00:00   assets/webshooter/sounds/sfx/speed_web_5.ogg
+===== FIN DIAGNOSTICO =====
