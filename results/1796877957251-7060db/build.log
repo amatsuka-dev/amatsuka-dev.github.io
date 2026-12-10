@@ -1,0 +1,10 @@
+No se llego a compilar. Revisa el paso 'Preparar proyecto' en la pestana Actions.
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+--- build.gradle ---
+--- Version de Gradle ---
+Gradle 9.9.3
+--- Recursos procesados ---
+--- .jar generados ---
+===== FIN DIAGNOSTICO =====
