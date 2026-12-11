@@ -6,54 +6,34 @@ Fabric Loom: 1.9.2
 :remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
-> Task :processResources
-> Task :classes
+/tmp/proj/src/main/java/com/webshooter/entity/WebProjectileEntity.java:82: error: detach() in WebProjectileEntity cannot override detach() in Entity
+    public void detach() { discard(); }
+                ^
+  overridden method is final
+1 error
 
-> Task :compileClientJava FAILED
-/tmp/proj/src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java:58: error: cannot find symbol
-        boolean hideMain = hide && ShooterHands.holdsHand(p, net.minecraft.util.Hand.MAIN_HAND);
-                                                          ^
-  symbol:   variable p
-  location: class PlayerEntityModelMixin
-/tmp/proj/src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java:59: error: cannot find symbol
-        boolean hideOff = hide && ShooterHands.holdsHand(p, net.minecraft.util.Hand.OFF_HAND);
-                                                         ^
-  symbol:   variable p
-  location: class PlayerEntityModelMixin
-2 errors
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796939082991.json
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796952945194.json
 
 [Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':compileClientJava'.
+Execution failed for task ':compileJava'.
 > Compilation failed; see the compiler output below.
-  /tmp/proj/src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java:58: error: cannot find symbol
-          boolean hideMain = hide && ShooterHands.holdsHand(p, net.minecraft.util.Hand.MAIN_HAND);
-                                                            ^
-    symbol:   variable p
-    location: class PlayerEntityModelMixin
-  /tmp/proj/src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java:59: error: cannot find symbol
-          boolean hideOff = hide && ShooterHands.holdsHand(p, net.minecraft.util.Hand.OFF_HAND);
-                                                           ^
-    symbol:   variable p
-    location: class PlayerEntityModelMixin
-  2 errors
+  /tmp/proj/src/main/java/com/webshooter/entity/WebProjectileEntity.java:82: error: detach() in WebProjectileEntity cannot override detach() in Entity
+      public void detach() { discard(); }
+                  ^
+    overridden method is final
+  1 error
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD FAILED in 18s
-3 actionable tasks: 3 executed
+BUILD FAILED in 21s
+1 actionable task: 1 executed
 
 ===== DIAGNOSTICO =====
 --- Archivos que recibio GitHub ---
@@ -62,7 +42,15 @@ BUILD FAILED in 18s
 ./PLAN_PASOS.txt
 ./PRUEBAS_0.10.1.txt
 ./PRUEBAS_0.11.1.txt
+./PRUEBAS_0.11.13.txt
+./PRUEBAS_0.11.14.txt
+./PRUEBAS_0.11.15.txt
+./PRUEBAS_0.11.16.txt
+./PRUEBAS_0.11.17.txt
+./PRUEBAS_0.11.18.txt
+./PRUEBAS_0.11.19.txt
 ./PRUEBAS_0.11.1_fixed.txt
+./PRUEBAS_0.11.20.txt
 ./PRUEBAS_0.11.9.txt
 ./PRUEBAS_0.8.1.txt
 ./PRUEBAS_0.9.0.txt
@@ -114,6 +102,7 @@ BUILD FAILED in 18s
 ./src/client/java/com/webshooter/client/WindSound.java
 ./src/client/java/com/webshooter/client/ZipPhysics.java
 ./src/client/java/com/webshooter/client/mixin/CameraMixin.java
+./src/client/java/com/webshooter/client/mixin/CapeFeatureRendererMixin.java
 ./src/client/java/com/webshooter/client/mixin/EntityLookMixin.java
 ./src/client/java/com/webshooter/client/mixin/GameRendererMixin.java
 ./src/client/java/com/webshooter/client/mixin/HeldItemFeatureRendererMixin.java
@@ -151,6 +140,7 @@ BUILD FAILED in 18s
 ./src/main/java/com/webshooter/net/DualAnchorC2SPayload.java
 ./src/main/java/com/webshooter/net/DualAnchorS2CPayload.java
 ./src/main/java/com/webshooter/net/WebGrabC2SPayload.java
+./src/main/java/com/webshooter/net/WebLayerS2CPayload.java
 ./src/main/java/com/webshooter/net/WebShooterNetworking.java
 ./src/main/java/com/webshooter/net/WebStateC2SPayload.java
 ./src/main/java/com/webshooter/net/WebStateS2CPayload.java
@@ -251,35 +241,5 @@ java {
 --- Version de Gradle ---
 Gradle 8.12.1
 --- Recursos procesados ---
-build/resources/main/assets/webshooter/lang/en_us.json
-build/resources/main/assets/webshooter/lang/es_es.json
-build/resources/main/assets/webshooter/lang/es_mx.json
-build/resources/main/assets/webshooter/models/item/web_cocoon.json
-build/resources/main/assets/webshooter/models/item/web_shooter.json
-build/resources/main/assets/webshooter/sounds.json
-build/resources/main/assets/webshooter/sounds/sfx/shoot_1.ogg
-build/resources/main/assets/webshooter/sounds/sfx/shoot_2.ogg
-build/resources/main/assets/webshooter/sounds/sfx/shoot_3.ogg
-build/resources/main/assets/webshooter/sounds/sfx/shoot_4.ogg
-build/resources/main/assets/webshooter/sounds/sfx/shoot_5.ogg
-build/resources/main/assets/webshooter/sounds/sfx/shoot_6.ogg
-build/resources/main/assets/webshooter/sounds/sfx/sostener_web.ogg
-build/resources/main/assets/webshooter/sounds/sfx/speed_web_1.ogg
-build/resources/main/assets/webshooter/sounds/sfx/speed_web_2.ogg
-build/resources/main/assets/webshooter/sounds/sfx/speed_web_3.ogg
-build/resources/main/assets/webshooter/sounds/sfx/speed_web_4.ogg
-build/resources/main/assets/webshooter/sounds/sfx/speed_web_5.ogg
-build/resources/main/assets/webshooter/sounds/sfx/speed_web_6.ogg
-build/resources/main/assets/webshooter/textures/entity/web_layer/full_web.png
-build/resources/main/assets/webshooter/textures/entity/web_layer/low_web.png
-build/resources/main/assets/webshooter/textures/entity/web_layer/medium_web.png
-build/resources/main/assets/webshooter/textures/entity/web_layer/ultralow_web.png
-build/resources/main/assets/webshooter/textures/entity/web_strand.png
-build/resources/main/assets/webshooter/textures/item/web_cocoon.png
-build/resources/main/assets/webshooter/textures/item/web_shooter_clasic.png
-build/resources/main/assets/webshooter/textures/item/web_tip.png
-build/resources/main/assets/webshooter/textures/mob_effect/webbed.png
-build/resources/main/fabric.mod.json
-build/resources/main/webshooter.mixins.json
 --- .jar generados ---
 ===== FIN DIAGNOSTICO =====
