@@ -1,0 +1,249 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
+
+> Task :compileJava
+/tmp/proj/src/main/java/com/webshooter/entity/WebProjectileEntity.java:230: error: cannot find symbol
+                snd(ssw, SoundEvents.ENTITY_LEASH_KNOT_HIT, from, 0.9f, 0.8f);
+                                    ^
+  symbol:   variable ENTITY_LEASH_KNOT_HIT
+  location: class SoundEvents
+1 error
+
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797146862345.json
+
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /tmp/proj/src/main/java/com/webshooter/entity/WebProjectileEntity.java:230: error: cannot find symbol
+                  snd(ssw, SoundEvents.ENTITY_LEASH_KNOT_HIT, from, 0.9f, 0.8f);
+                                      ^
+    symbol:   variable ENTITY_LEASH_KNOT_HIT
+    location: class SoundEvents
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 16s
+1 actionable task: 1 executed
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./.gitignore
+./LEEME_PROYECTO.txt
+./PLAN_PASOS.txt
+./PRUEBAS_0.10.1.txt
+./PRUEBAS_0.11.1.txt
+./PRUEBAS_0.11.13.txt
+./PRUEBAS_0.11.14.txt
+./PRUEBAS_0.11.15.txt
+./PRUEBAS_0.11.16.txt
+./PRUEBAS_0.11.17.txt
+./PRUEBAS_0.11.18.txt
+./PRUEBAS_0.11.19.txt
+./PRUEBAS_0.11.1_fixed.txt
+./PRUEBAS_0.11.20.txt
+./PRUEBAS_0.11.9.txt
+./PRUEBAS_0.12.0.txt
+./PRUEBAS_0.8.1.txt
+./PRUEBAS_0.9.0.txt
+./PRUEBAS_0.9.1.txt
+./PRUEBAS_0.9.2.txt
+./PRUEBAS_0.9.3.txt
+./PRUEBAS_0.9.4.txt
+./PRUEBAS_0.9.5.txt
+./PRUEBAS_0.9.6.txt
+./PRUEBAS_0.9.7.txt
+./PRUEBAS_0.9.8.txt
+./PRUEBAS_0.9.9.txt
+./README.md
+./build.gradle
+./docs/MODULOS.md
+./docs/SPEC.md
+./gradle.properties
+./optional/ModMenuIntegration.java
+./settings.gradle
+./src/client/java/com/webshooter/client/BridgeClient.java
+./src/client/java/com/webshooter/client/BridgePhysics.java
+./src/client/java/com/webshooter/client/CameraFx.java
+./src/client/java/com/webshooter/client/ClientWebController.java
+./src/client/java/com/webshooter/client/ClimbPhysics.java
+./src/client/java/com/webshooter/client/CocoonFeatureRenderer.java
+./src/client/java/com/webshooter/client/CocoonStrandRenderer.java
+./src/client/java/com/webshooter/client/CombatClient.java
+./src/client/java/com/webshooter/client/DivePhysics.java
+./src/client/java/com/webshooter/client/FirstPersonArm.java
+./src/client/java/com/webshooter/client/KeyShare.java
+./src/client/java/com/webshooter/client/Parkour.java
+./src/client/java/com/webshooter/client/PolishClient.java
+./src/client/java/com/webshooter/client/SlingPhysics.java
+./src/client/java/com/webshooter/client/SpeedFx.java
+./src/client/java/com/webshooter/client/SpiderRig.java
+./src/client/java/com/webshooter/client/StrandFx.java
+./src/client/java/com/webshooter/client/SuperJump.java
+./src/client/java/com/webshooter/client/SwingAssist.java
+./src/client/java/com/webshooter/client/SwingPhysics.java
+./src/client/java/com/webshooter/client/WebAnimator.java
+./src/client/java/com/webshooter/client/WebHoldSound.java
+./src/client/java/com/webshooter/client/WebPose.java
+./src/client/java/com/webshooter/client/WebPoseApplier.java
+./src/client/java/com/webshooter/client/WebProjectileRenderer.java
+./src/client/java/com/webshooter/client/WebRenderer.java
+./src/client/java/com/webshooter/client/WebRope.java
+./src/client/java/com/webshooter/client/WebShooterClient.java
+./src/client/java/com/webshooter/client/WebShooterConfigScreen.java
+./src/client/java/com/webshooter/client/WebShooterOptionsScreen.java
+./src/client/java/com/webshooter/client/WindSound.java
+./src/client/java/com/webshooter/client/ZipPhysics.java
+./src/client/java/com/webshooter/client/mixin/CameraMixin.java
+./src/client/java/com/webshooter/client/mixin/CapeFeatureRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/EntityLookMixin.java
+./src/client/java/com/webshooter/client/mixin/GameRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/HeldItemFeatureRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/HeldItemRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/ItemRendererMixin.java
+./src/client/java/com/webshooter/client/mixin/KeyBindingAccessor.java
+./src/client/java/com/webshooter/client/mixin/KeyboardInputMixin.java
+./src/client/java/com/webshooter/client/mixin/MinecraftClientMixin.java
+./src/client/java/com/webshooter/client/mixin/OptionsScreenMixin.java
+./src/client/java/com/webshooter/client/mixin/PlayerEntityModelMixin.java
+./src/client/java/com/webshooter/client/mixin/PlayerEntityRendererMixin.java
+./src/client/resources/assets/webshooter/spider/capullo_spider_web.geo.json
+./src/client/resources/assets/webshooter/spider/spider_person.animation.json
+./src/client/resources/assets/webshooter/spider/spider_person.geo.json
+./src/client/resources/webshooter.client.mixins.json
+./src/main/java/com/webshooter/ModItems.java
+./src/main/java/com/webshooter/WebShooterMod.java
+./src/main/java/com/webshooter/bridge/BridgeManager.java
+./src/main/java/com/webshooter/combat/CombatManager.java
+./src/main/java/com/webshooter/config/WebShooterConfig.java
+./src/main/java/com/webshooter/effect/ModEffects.java
+./src/main/java/com/webshooter/effect/WebbedStatusEffect.java
+./src/main/java/com/webshooter/entity/ModEntities.java
+./src/main/java/com/webshooter/entity/WebProjectileEntity.java
+./src/main/java/com/webshooter/item/WebShooterItem.java
+./src/main/java/com/webshooter/mixin/ServerPlayNetworkHandlerAccessor.java
+./src/main/java/com/webshooter/net/AnchorData.java
+./src/main/java/com/webshooter/net/BridgeCreateC2SPayload.java
+./src/main/java/com/webshooter/net/BridgeData.java
+./src/main/java/com/webshooter/net/BridgeNetworking.java
+./src/main/java/com/webshooter/net/BridgeSyncS2CPayload.java
+./src/main/java/com/webshooter/net/CocoonPinS2CPayload.java
+./src/main/java/com/webshooter/net/CombatShotC2SPayload.java
+./src/main/java/com/webshooter/net/ConfigSyncS2CPayload.java
+./src/main/java/com/webshooter/net/DualAnchorC2SPayload.java
+./src/main/java/com/webshooter/net/DualAnchorS2CPayload.java
+./src/main/java/com/webshooter/net/WebGrabC2SPayload.java
+./src/main/java/com/webshooter/net/WebLayerS2CPayload.java
+./src/main/java/com/webshooter/net/WebShooterNetworking.java
+./src/main/java/com/webshooter/net/WebStateC2SPayload.java
+./src/main/java/com/webshooter/net/WebStateS2CPayload.java
+./src/main/java/com/webshooter/sound/ModSounds.java
+./src/main/java/com/webshooter/state/PlayerWebStates.java
+./src/main/java/com/webshooter/state/WebState.java
+./src/main/java/com/webshooter/util/AnchorFinder.java
+./src/main/java/com/webshooter/util/ArmAlternator.java
+./src/main/java/com/webshooter/util/RateLimiter.java
+./src/main/java/com/webshooter/util/ShooterHands.java
+./src/main/java/com/webshooter/util/WebArms.java
+./src/main/java/com/webshooter/util/WebOrigin.java
+./src/main/resources/assets/webshooter/lang/en_us.json
+./src/main/resources/assets/webshooter/lang/es_es.json
+./src/main/resources/assets/webshooter/lang/es_mx.json
+./src/main/resources/assets/webshooter/models/item/web_cocoon.json
+./src/main/resources/assets/webshooter/models/item/web_shooter.json
+./src/main/resources/assets/webshooter/sounds.json
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_1.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_2.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_3.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_4.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_5.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/shoot_6.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/sostener_web.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_1.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_2.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_3.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_4.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_5.ogg
+./src/main/resources/assets/webshooter/sounds/sfx/speed_web_6.ogg
+./src/main/resources/assets/webshooter/textures/entity/web_layer/full_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_layer/low_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_layer/medium_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_layer/ultralow_web.png
+./src/main/resources/assets/webshooter/textures/entity/web_strand.png
+./src/main/resources/assets/webshooter/textures/item/web_cocoon.png
+./src/main/resources/assets/webshooter/textures/item/web_shooter_clasic.png
+./src/main/resources/assets/webshooter/textures/item/web_tip.png
+./src/main/resources/assets/webshooter/textures/mob_effect/webbed.png
+./src/main/resources/fabric.mod.json
+./src/main/resources/webshooter.mixins.json
+--- build.gradle ---
+plugins {
+	id 'fabric-loom' version '1.9-SNAPSHOT'
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	mavenCentral()
+}
+
+loom {
+	// Código de cliente en src/client, común en src/main.
+	splitEnvironmentSourceSets()
+
+	mods {
+		"webshooter" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+// Loom no expande ${version} por sí solo en fabric.mod.json; lo hacemos aquí para que
+// el jar muestre la versión real (tomada de gradle.properties -> mod_version).
+processResources {
+	inputs.property "version", project.version
+	filesMatching("fabric.mod.json") {
+		expand "version": project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.encoding = "UTF-8"
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.toVersion(21)
+	targetCompatibility = JavaVersion.toVersion(21)
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+--- .jar generados ---
+===== FIN DIAGNOSTICO =====
