@@ -13,76 +13,28 @@ Fabric Loom: 1.11.8
 > Task :validateAccessWidener
 > Task :remapSourcesJar
 
-> Task :compileKotlin FAILED
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:171:73 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:180:71 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:180:86 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:189:65 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:189:80 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:193:127 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:194:67 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:265:106 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:273:62 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:283:67 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/ModCommands.kt:300:62 Argument type mismatch: actual type is 'Component?', but 'Any' was expected.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/FlashService.kt:119:46 Cannot access 'field levels: (Mutable)Map<ResourceKey<Level!>!, ServerLevel!>!': it is private in 'net/minecraft/server/MinecraftServer'.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/FlashService.kt:119:53 None of the following candidates is applicable:
-fun <T> Array<out T>.firstOrNull(): T?
-fun ByteArray.firstOrNull(): Byte?
-fun ShortArray.firstOrNull(): Short?
-fun IntArray.firstOrNull(): Int?
-fun LongArray.firstOrNull(): Long?
-fun FloatArray.firstOrNull(): Float?
-fun DoubleArray.firstOrNull(): Double?
-fun BooleanArray.firstOrNull(): Boolean?
-fun CharArray.firstOrNull(): Char?
-fun <T> Array<out T>.firstOrNull(predicate: (T) -> Boolean): T?
-fun ByteArray.firstOrNull(predicate: (Byte) -> Boolean): Byte?
-fun ShortArray.firstOrNull(predicate: (Short) -> Boolean): Short?
-fun IntArray.firstOrNull(predicate: (Int) -> Boolean): Int?
-fun LongArray.firstOrNull(predicate: (Long) -> Boolean): Long?
-fun FloatArray.firstOrNull(predicate: (Float) -> Boolean): Float?
-fun DoubleArray.firstOrNull(predicate: (Double) -> Boolean): Double?
-fun BooleanArray.firstOrNull(predicate: (Boolean) -> Boolean): Boolean?
-fun CharArray.firstOrNull(predicate: (Char) -> Boolean): Char?
-fun <T> Iterable<T>.firstOrNull(): T?
-fun <T> List<T>.firstOrNull(): T?
-fun <T> Iterable<T>.firstOrNull(predicate: (T) -> Boolean): T?
-fun UIntArray.firstOrNull(): UInt?
-fun ULongArray.firstOrNull(): ULong?
-fun UByteArray.firstOrNull(): UByte?
-fun UShortArray.firstOrNull(): UShort?
-fun UIntArray.firstOrNull(predicate: (UInt) -> Boolean): UInt?
-fun ULongArray.firstOrNull(predicate: (ULong) -> Boolean): ULong?
-fun UByteArray.firstOrNull(predicate: (UByte) -> Boolean): UByte?
-fun UShortArray.firstOrNull(predicate: (UShort) -> Boolean): UShort?
-fun IntProgression.firstOrNull(): Int?
-fun LongProgression.firstOrNull(): Long?
-fun CharProgression.firstOrNull(): Char?
-fun UIntProgression.firstOrNull(): UInt?
-fun ULongProgression.firstOrNull(): ULong?
-fun <T> Sequence<T>.firstOrNull(): T?
-fun <T> Sequence<T>.firstOrNull(predicate: (T) -> Boolean): T?
-fun CharSequence.firstOrNull(): Char?
-fun CharSequence.firstOrNull(predicate: (Char) -> Boolean): Char?
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/FlashService.kt:119:70 Unresolved reference 'dimension'.
-e: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/FlashService.kt:120:37 Return type mismatch: expected 'Pair<ServerLevel, BlockPos>', actual 'Pair<Any, BlockPos!>'.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797723847415.json
+> Task :compileKotlin
+w: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/RotomRelationsData.kt:33:69 Java type mismatch: inferred type is 'Nothing?', but 'DataFixTypes' was expected.
+w: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/RotomSavedData.kt:55:65 Java type mismatch: inferred type is 'Nothing?', but 'DataFixTypes' was expected.
+w: file:///tmp/proj/src/main/kotlin/com/rotomphone/service/RotomStateData.kt:144:65 Java type mismatch: inferred type is 'Nothing?', but 'DataFixTypes' was expected.
+
+> Task :compileJava NO-SOURCE
+> Task :classes
+> Task :compileClientKotlin
+> Task :compileClientJava
+> Task :jar
+> Task :clientClasses
+> Task :compileTestKotlin NO-SOURCE
+> Task :compileTestJava NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :check
+> Task :remapJar
+> Task :assemble
+> Task :build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797727505289.json
 
 [Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':compileKotlin'.
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
-   > Compilation error. See log for more details
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights.
-> Get more help at https://help.gradle.org.
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
 
@@ -90,8 +42,8 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 44s
-7 actionable tasks: 7 executed
+BUILD SUCCESSFUL in 1m 21s
+11 actionable tasks: 11 executed
 
 ===== DIAGNOSTICO =====
 --- Archivos que recibio GitHub ---
@@ -149,6 +101,7 @@ BUILD FAILED in 44s
 ./src/client/java/com/rotomphone/client/minephone/Wallpapers.java
 ./src/client/java/com/rotomphone/client/minephone/WebView.java
 ./src/client/java/com/rotomphone/client/minephone/WebViewImpl.java
+./src/client/java/com/rotomphone/client/mixin/ItemInHandRendererMixin.java
 ./src/client/kotlin/com/rotomphone/client/ClientApps.kt
 ./src/client/kotlin/com/rotomphone/client/ClientFeed.kt
 ./src/client/kotlin/com/rotomphone/client/ClientPhone.kt
@@ -161,6 +114,7 @@ BUILD FAILED in 44s
 ./src/client/kotlin/com/rotomphone/client/RotomModels.kt
 ./src/client/kotlin/com/rotomphone/client/RotomNotices.kt
 ./src/client/kotlin/com/rotomphone/client/RotomPhoneClient.kt
+./src/client/kotlin/com/rotomphone/client/RotomPhoneClientEntry.kt
 ./src/client/kotlin/com/rotomphone/client/RotomPhoneItemRenderer.kt
 ./src/client/kotlin/com/rotomphone/client/RotomPhoneRenderer.kt
 ./src/client/kotlin/com/rotomphone/client/RotomRelations.kt
@@ -231,8 +185,10 @@ BUILD FAILED in 44s
 ./src/client/resources/assets/rotomphone/textures/gui/rotom_apps/glyph_plus.png.mcmeta
 ./src/client/resources/assets/rotomphone/textures/gui/rotom_apps/glyph_speaker.png
 ./src/client/resources/assets/rotomphone/textures/gui/rotom_apps/glyph_speaker.png.mcmeta
+./src/client/resources/rotomphone.client.mixins.json
 ./src/main/kotlin/com/rotomphone/ModCommands.kt
 ./src/main/kotlin/com/rotomphone/RotomPhoneMod.kt
+./src/main/kotlin/com/rotomphone/RotomPhoneModEntry.kt
 ./src/main/kotlin/com/rotomphone/app/AppRegistry.kt
 ./src/main/kotlin/com/rotomphone/app/PhoneApp.kt
 ./src/main/kotlin/com/rotomphone/app/apps/CraftingApp.kt
@@ -241,10 +197,6 @@ BUILD FAILED in 44s
 ./src/main/kotlin/com/rotomphone/app/apps/PcApp.kt
 ./src/main/kotlin/com/rotomphone/app/apps/PokedexApp.kt
 ./src/main/kotlin/com/rotomphone/app/apps/PokenavApp.kt
-./src/main/kotlin/com/rotomphone/compat/CobblemonBridge.kt
-./src/main/kotlin/com/rotomphone/compat/SimulatedItemUse.kt
-./src/main/kotlin/com/rotomphone/component/LinkedRotom.kt
-./src/main/kotlin/com/rotomphone/component/PhoneCooldowns.kt
 --- build.gradle ---
 plugins {
     id 'fabric-loom' version '1.11-SNAPSHOT'
@@ -364,6 +316,7 @@ build/resources/client/assets/rotomphone/textures/gui/rotom_apps/glyph_plus.png
 build/resources/client/assets/rotomphone/textures/gui/rotom_apps/glyph_plus.png.mcmeta
 build/resources/client/assets/rotomphone/textures/gui/rotom_apps/glyph_speaker.png
 build/resources/client/assets/rotomphone/textures/gui/rotom_apps/glyph_speaker.png.mcmeta
+build/resources/client/rotomphone.client.mixins.json
 build/resources/main/NOTICE-MCEF.txt
 build/resources/main/assets/rotomphone/lang/en_us.json
 build/resources/main/assets/rotomphone/lang/es_es.json
@@ -375,6 +328,9 @@ build/resources/main/assets/rotomphone/models/item/chip_pokedex.json
 build/resources/main/assets/rotomphone/models/item/chip_pokenav.json
 build/resources/main/assets/rotomphone/models/item/rotom_phone.json
 build/resources/main/assets/rotomphone/models/item/rotom_phone_3d.json
+build/resources/main/assets/rotomphone/models/item/rotom_phone_dyed.json
+build/resources/main/assets/rotomphone/models/item/rotom_phone_dyed_on.json
+build/resources/main/assets/rotomphone/models/item/rotom_phone_on.json
 build/resources/main/assets/rotomphone/models/item/smartphone.json
 build/resources/main/assets/rotomphone/models/rotom/rotom.json
 build/resources/main/assets/rotomphone/textures/item/chip_crafting.png
@@ -389,6 +345,9 @@ build/resources/main/assets/rotomphone/textures/item/rotom_eyes.png
 build/resources/main/assets/rotomphone/textures/item/rotom_eyes.png.mcmeta
 build/resources/main/assets/rotomphone/textures/item/rotom_phone.png
 build/resources/main/assets/rotomphone/textures/item/rotom_phone_3d.png
+build/resources/main/assets/rotomphone/textures/item/rotom_phone_colors.png
+build/resources/main/assets/rotomphone/textures/item/rotom_phone_screen_off.png
+build/resources/main/assets/rotomphone/textures/item/rotom_phone_screen_on.png
 build/resources/main/assets/rotomphone/textures/item/smartphone.png
 build/resources/main/data/rotomphone/recipe/chip_crafting.json
 build/resources/main/data/rotomphone/recipe/chip_ender.json
@@ -400,68 +359,130 @@ build/resources/main/data/rotomphone/recipe/smartphone.json
 build/resources/main/fabric.mod.json
 build/resources/main/rotomphone.accesswidener
 --- .jar generados ---
+## /tmp/proj/build/devlibs/rotom-phone-0.1.0-dev.jar
+Archive:  /tmp/proj/build/devlibs/rotom-phone-0.1.0-dev.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-20 00:46   META-INF/
+       25  2026-12-20 00:46   META-INF/MANIFEST.MF
+       99  2026-12-20 00:46   META-INF/rotom-phone.kotlin_module
+        0  2026-12-20 00:45   com/
+        0  2026-12-20 00:45   com/rotomphone/
+        0  2026-12-20 00:45   com/rotomphone/upgrade/
+     6376  2026-12-20 00:45   com/rotomphone/upgrade/UpgradeType.class
+     1699  2026-12-20 00:45   com/rotomphone/upgrade/UpgradeType$Companion.class
+        0  2026-12-20 00:45   com/rotomphone/app/
+     2625  2026-12-20 00:45   com/rotomphone/app/AppRegistry.class
+        0  2026-12-20 00:45   com/rotomphone/app/apps/
+     2792  2026-12-20 00:45   com/rotomphone/app/apps/PortableEnderMenu.class
+     2160  2026-12-20 00:45   com/rotomphone/app/apps/PcApp.class
+     2000  2026-12-20 00:45   com/rotomphone/app/apps/PokedexApp.class
+     3588  2026-12-20 00:45   com/rotomphone/app/apps/CraftingApp.class
+     3924  2026-12-20 00:45   com/rotomphone/app/apps/EnderApp.class
+     4820  2026-12-20 00:45   com/rotomphone/app/apps/PokenavApp.class
+     1724  2026-12-20 00:45   com/rotomphone/app/apps/PortableCraftingMenu.class
+     4411  2026-12-20 00:45   com/rotomphone/app/apps/HealApp.class
+      870  2026-12-20 00:45   com/rotomphone/app/PhoneApp.class
+        0  2026-12-20 00:45   com/rotomphone/compat/
+     2211  2026-12-20 00:45   com/rotomphone/compat/CobblemonBridge$RotomCheck.class
+    16856  2026-12-20 00:45   com/rotomphone/compat/CobblemonBridge.class
+     5775  2026-12-20 00:45   com/rotomphone/compat/SimulatedItemUse.class
+        0  2026-12-20 00:45   com/rotomphone/config/
+    10540  2026-12-20 00:45   com/rotomphone/config/RotomConfig.class
+     4584  2026-12-20 00:45   com/rotomphone/config/RotomConfig$Companion.class
 ## /tmp/proj/build/devlibs/rotom-phone-0.1.0-sources.jar
 Archive:  /tmp/proj/build/devlibs/rotom-phone-0.1.0-sources.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  2026-12-19 23:44   META-INF/
-       25  2026-12-19 23:44   META-INF/MANIFEST.MF
-        0  2026-12-19 23:43   assets/
-        0  2026-12-19 23:43   assets/rotomphone/
-        0  2026-12-19 23:43   assets/rotomphone/display/
-     1554  2026-12-19 23:43   assets/rotomphone/display/rotom_display.json
-        0  2026-12-19 23:43   assets/rotomphone/textures/
-        0  2026-12-19 23:43   assets/rotomphone/textures/gui/
-        0  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/
-     2584  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_gallery.png
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_gear.png.mcmeta
-      178  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/app_crafting.png
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_mic.png.mcmeta
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_note.png.mcmeta
-     3471  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_speaker.png
-     1824  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_back.png
-     2462  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_person.png
-     2855  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_handset.png
-      164  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/app_healing.png
-      258  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/app_pc.png
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_person.png.mcmeta
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_globe.png.mcmeta
-     1391  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_bubble.png
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_clock.png.mcmeta
-       25  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_bubble.png.mcmeta
-     3070  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_bag.png
-     1807  2026-12-19 23:43   assets/rotomphone/textures/gui/rotom_apps/glyph_camera.png
+        0  2026-12-20 00:45   META-INF/
+       25  2026-12-20 00:45   META-INF/MANIFEST.MF
+        0  2026-12-20 00:44   assets/
+        0  2026-12-20 00:44   assets/rotomphone/
+        0  2026-12-20 00:44   assets/rotomphone/textures/
+        0  2026-12-20 00:44   assets/rotomphone/textures/entity/
+        0  2026-12-20 00:44   assets/rotomphone/textures/entity/rotom/
+     3757  2026-12-20 00:44   assets/rotomphone/textures/entity/rotom/rotom_base_on.png
+     3141  2026-12-20 00:44   assets/rotomphone/textures/entity/rotom/rotom_screen_off.png
+     2135  2026-12-20 00:44   assets/rotomphone/textures/entity/rotom/rotom_overlay.png
+     2219  2026-12-20 00:44   assets/rotomphone/textures/entity/rotom/rotom_screen_on.png
+     3159  2026-12-20 00:44   assets/rotomphone/textures/entity/rotom/rotom_base.png
+        0  2026-12-20 00:44   assets/rotomphone/textures/gui/
+        0  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/
+     2462  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_person.png
+       25  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_play.png.mcmeta
+     2855  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_handset.png
+       25  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_back.png.mcmeta
+     3070  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_bag.png
+       25  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_gallery.png.mcmeta
+     3284  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_flip.png
+       25  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_globe.png.mcmeta
+      259  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/app_pokenav.png
+     1709  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_note.png
+     1391  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_bubble.png
+       25  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_speaker.png.mcmeta
+       25  2026-12-20 00:44   assets/rotomphone/textures/gui/rotom_apps/glyph_bubble.png.mcmeta
 ## /tmp/proj/build/libs/rotom-phone-0.1.0-sources.jar
 Archive:  /tmp/proj/build/libs/rotom-phone-0.1.0-sources.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-     6227  2026-12-19 23:44   META-INF/MANIFEST.MF
-        0  2026-12-19 23:44   com/
-        0  2026-12-19 23:44   com/rotomphone/
-        0  2026-12-19 23:44   com/rotomphone/client/
-        0  2026-12-19 23:44   com/rotomphone/client/minephone/
-      159  2026-12-19 23:44   com/rotomphone/client/minephone/Tex.java
-     4176  2026-12-19 23:44   com/rotomphone/client/minephone/Wallpapers.java
-     5335  2026-12-19 23:44   com/rotomphone/client/minephone/VideoFeed.java
-     5028  2026-12-19 23:44   com/rotomphone/client/minephone/AppStore.java
-     9878  2026-12-19 23:44   com/rotomphone/client/minephone/Gallery.java
-     3754  2026-12-19 23:44   com/rotomphone/client/minephone/ProfilePics.java
-     6627  2026-12-19 23:44   com/rotomphone/client/minephone/Relay.java
-     5272  2026-12-19 23:44   com/rotomphone/client/minephone/PhotoCamera.java
-     8440  2026-12-19 23:44   com/rotomphone/client/minephone/CallManager.java
-     7085  2026-12-19 23:44   com/rotomphone/client/minephone/Gfx.java
-     2122  2026-12-19 23:44   com/rotomphone/client/minephone/WebView.java
-     4764  2026-12-19 23:44   com/rotomphone/client/minephone/PhoneScreen.java
-     3712  2026-12-19 23:44   com/rotomphone/client/minephone/Phone3D.java
-      258  2026-12-19 23:44   com/rotomphone/client/minephone/Shot.java
-     3561  2026-12-19 23:44   com/rotomphone/client/minephone/PhoneConfig.java
-     5494  2026-12-19 23:44   com/rotomphone/client/minephone/RotomView.java
-     2955  2026-12-19 23:44   com/rotomphone/client/minephone/PhoneMod.java
-     3785  2026-12-19 23:44   com/rotomphone/client/minephone/PhoneAudio.java
-     4459  2026-12-19 23:44   com/rotomphone/client/minephone/PhoneLayoutScreen.java
-     3487  2026-12-19 23:44   com/rotomphone/client/minephone/WebViewImpl.java
-      561  2026-12-19 23:44   com/rotomphone/client/minephone/GalleryBridge.java
-    78268  2026-12-19 23:44   com/rotomphone/client/minephone/PhoneUi.java
+     6367  2026-12-20 00:45   META-INF/MANIFEST.MF
+        0  2026-12-20 00:45   com/
+        0  2026-12-20 00:45   com/rotomphone/
+        0  2026-12-20 00:45   com/rotomphone/client/
+        0  2026-12-20 00:45   com/rotomphone/client/minephone/
+      561  2026-12-20 00:45   com/rotomphone/client/minephone/GalleryBridge.java
+     7085  2026-12-20 00:45   com/rotomphone/client/minephone/Gfx.java
+     5335  2026-12-20 00:45   com/rotomphone/client/minephone/VideoFeed.java
+     3561  2026-12-20 00:45   com/rotomphone/client/minephone/PhoneConfig.java
+      159  2026-12-20 00:45   com/rotomphone/client/minephone/Tex.java
+     4459  2026-12-20 00:45   com/rotomphone/client/minephone/PhoneLayoutScreen.java
+     4176  2026-12-20 00:45   com/rotomphone/client/minephone/Wallpapers.java
+     2952  2026-12-20 00:45   com/rotomphone/client/minephone/Avatar.java
+     3754  2026-12-20 00:45   com/rotomphone/client/minephone/ProfilePics.java
+      258  2026-12-20 00:45   com/rotomphone/client/minephone/Shot.java
+     2955  2026-12-20 00:45   com/rotomphone/client/minephone/PhoneMod.java
+     2122  2026-12-20 00:45   com/rotomphone/client/minephone/WebView.java
+     3712  2026-12-20 00:45   com/rotomphone/client/minephone/Phone3D.java
+     3785  2026-12-20 00:45   com/rotomphone/client/minephone/PhoneAudio.java
+     5028  2026-12-20 00:45   com/rotomphone/client/minephone/AppStore.java
+     6627  2026-12-20 00:45   com/rotomphone/client/minephone/Relay.java
+     3487  2026-12-20 00:45   com/rotomphone/client/minephone/WebViewImpl.java
+    78268  2026-12-20 00:45   com/rotomphone/client/minephone/PhoneUi.java
+     5494  2026-12-20 00:45   com/rotomphone/client/minephone/RotomView.java
+     2716  2026-12-20 00:45   com/rotomphone/client/minephone/Messages.java
+     8440  2026-12-20 00:45   com/rotomphone/client/minephone/CallManager.java
+     4764  2026-12-20 00:45   com/rotomphone/client/minephone/PhoneScreen.java
+## /tmp/proj/build/libs/rotom-phone-0.1.0.jar
+Archive:  /tmp/proj/build/libs/rotom-phone-0.1.0.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     8917  1980-01-01 00:00   META-INF/MANIFEST.MF
+        0  1980-01-01 00:00   META-INF/
+        0  1980-01-01 00:00   META-INF/jars/
+   221767  1980-01-01 00:00   META-INF/jars/mcef-2.1.6-1.21.1.jar
+       99  1980-01-01 00:00   META-INF/rotom-phone.kotlin_module
+       24  1980-01-01 00:00   META-INF/rotom-phone_client.kotlin_module
+      436  1980-01-01 00:00   NOTICE-MCEF.txt
+        0  1980-01-01 00:00   assets/
+        0  1980-01-01 00:00   assets/rotomphone/
+        0  1980-01-01 00:00   assets/rotomphone/animations/
+     7850  1980-01-01 00:00   assets/rotomphone/animations/rotom.animation.json
+        0  1980-01-01 00:00   assets/rotomphone/display/
+     1554  1980-01-01 00:00   assets/rotomphone/display/rotom_display.json
+        0  1980-01-01 00:00   assets/rotomphone/geo/
+    14243  1980-01-01 00:00   assets/rotomphone/geo/rotom.geo.json
+        0  1980-01-01 00:00   assets/rotomphone/lang/
+    12173  1980-01-01 00:00   assets/rotomphone/lang/en_us.json
+    12677  1980-01-01 00:00   assets/rotomphone/lang/es_es.json
+        0  1980-01-01 00:00   assets/rotomphone/models/
+        0  1980-01-01 00:00   assets/rotomphone/models/item/
+      100  1980-01-01 00:00   assets/rotomphone/models/item/chip_crafting.json
+       97  1980-01-01 00:00   assets/rotomphone/models/item/chip_ender.json
+       99  1980-01-01 00:00   assets/rotomphone/models/item/chip_healing.json
+       94  1980-01-01 00:00   assets/rotomphone/models/item/chip_pc.json
+       99  1980-01-01 00:00   assets/rotomphone/models/item/chip_pokedex.json
+       99  1980-01-01 00:00   assets/rotomphone/models/item/chip_pokenav.json
+     1053  1980-01-01 00:00   assets/rotomphone/models/item/rotom_phone.json
 ## /tmp/proj/build/processIncludeJars/mcef-2.1.6-1.21.1.jar
 Archive:  /tmp/proj/build/processIncludeJars/mcef-2.1.6-1.21.1.jar
   Length      Date    Time    Name
