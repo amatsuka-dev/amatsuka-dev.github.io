@@ -1,0 +1,160 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798103004170.json
+
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'rottomelevador'.
+> Could not resolve all artifacts for configuration 'classpath'.
+   > Could not resolve net.fabricmc:fabric-loom:1.20.2.
+     Required by:
+         root project : > net.fabricmc.fabric-loom-remap:net.fabricmc.fabric-loom-remap.gradle.plugin:1.20-SNAPSHOT:20261212.113635-2
+      > Plugin net.fabricmc:fabric-loom:1.20.2 requires at least Gradle 9.9.0. This build uses Gradle 8.12.1.
+
+* Try:
+> Upgrade to at least Gradle 9.9.0. See the instructions at https://docs.gradle.org/8.12.1/userguide/upgrading_version_8.html#sub:updating-gradle.
+> Downgrade plugin net.fabricmc:fabric-loom:1.20.2 to an older version compatible with Gradle 8.12.1.
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 6s
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./.gitignore
+./LEEME.md
+./build.gradle
+./gradle.properties
+./settings.gradle
+./src/client/java/com/rottom/elevador/client/ClientLinks.java
+./src/client/java/com/rottom/elevador/client/ElevatorModel.java
+./src/client/java/com/rottom/elevador/client/ElevatorMusic.java
+./src/client/java/com/rottom/elevador/client/ElevatorRenderer.java
+./src/client/java/com/rottom/elevador/client/ElevatorScreen.java
+./src/client/java/com/rottom/elevador/client/LinkRenderer.java
+./src/client/java/com/rottom/elevador/client/RottomElevadorClient.java
+./src/main/java/com/rottom/elevador/RottomElevador.java
+./src/main/java/com/rottom/elevador/block/ElevatorBlock.java
+./src/main/java/com/rottom/elevador/block/ElevatorBlockEntity.java
+./src/main/java/com/rottom/elevador/block/ElevatorType.java
+./src/main/java/com/rottom/elevador/item/ElevatorKeyItem.java
+./src/main/java/com/rottom/elevador/item/ElevatorRemoverItem.java
+./src/main/java/com/rottom/elevador/link/ElevatorLinks.java
+./src/main/java/com/rottom/elevador/link/Floor.java
+./src/main/java/com/rottom/elevador/link/Group.java
+./src/main/java/com/rottom/elevador/link/LinksPayload.java
+./src/main/java/com/rottom/elevador/link/Selection.java
+./src/main/java/com/rottom/elevador/panel/ChooseFloorPayload.java
+./src/main/java/com/rottom/elevador/panel/ElevatorPanel.java
+./src/main/java/com/rottom/elevador/panel/OpenPanelPayload.java
+./src/main/java/com/rottom/elevador/travel/ElevatorTrips.java
+./src/main/java/com/rottom/elevador/travel/SnapPayload.java
+./src/main/java/com/rottom/elevador/travel/TripPayload.java
+./src/main/java/com/rottom/elevador/travel/TurnPayload.java
+./src/main/resources/assets/rottomelevador/animations/elevator_1.animation.json
+./src/main/resources/assets/rottomelevador/animations/elevator_2.animation.json
+./src/main/resources/assets/rottomelevador/animations/elevator_3.animation.json
+./src/main/resources/assets/rottomelevador/blockstates/elevator_1.json
+./src/main/resources/assets/rottomelevador/blockstates/elevator_2.json
+./src/main/resources/assets/rottomelevador/blockstates/elevator_3.json
+./src/main/resources/assets/rottomelevador/geo/elevator_1.geo.json
+./src/main/resources/assets/rottomelevador/geo/elevator_2.geo.json
+./src/main/resources/assets/rottomelevador/geo/elevator_3.geo.json
+./src/main/resources/assets/rottomelevador/lang/en_us.json
+./src/main/resources/assets/rottomelevador/lang/es_ar.json
+./src/main/resources/assets/rottomelevador/lang/es_co.json
+./src/main/resources/assets/rottomelevador/lang/es_es.json
+./src/main/resources/assets/rottomelevador/lang/es_mx.json
+./src/main/resources/assets/rottomelevador/models/block/elevator.json
+./src/main/resources/assets/rottomelevador/models/item/elevator_1.json
+./src/main/resources/assets/rottomelevador/models/item/elevator_2.json
+./src/main/resources/assets/rottomelevador/models/item/elevator_3.json
+./src/main/resources/assets/rottomelevador/models/item/elevator_key.json
+./src/main/resources/assets/rottomelevador/models/item/elevator_remover.json
+./src/main/resources/assets/rottomelevador/sounds.json
+./src/main/resources/assets/rottomelevador/sounds/door.ogg
+./src/main/resources/assets/rottomelevador/sounds/music.ogg
+./src/main/resources/assets/rottomelevador/textures/entity/elevator.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/arrow_down.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/arrow_down_hover.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/arrow_up.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/arrow_up_hover.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/button_hover.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_0.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_1.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_2.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_3.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_4.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_5.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_6.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_7.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_8.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/number_9.png
+./src/main/resources/assets/rottomelevador/textures/gui/elevator/panel.png
+./src/main/resources/assets/rottomelevador/textures/item/elevator_1.png
+./src/main/resources/assets/rottomelevador/textures/item/elevator_2.png
+./src/main/resources/assets/rottomelevador/textures/item/elevator_3.png
+./src/main/resources/assets/rottomelevador/textures/item/elevator_key.png
+./src/main/resources/assets/rottomelevador/textures/item/elevator_remover.png
+./src/main/resources/fabric.mod.json
+--- build.gradle ---
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+repositories {
+	maven {
+		name = 'GeckoLib'
+		url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+		content { includeGroup 'software.bernie.geckolib' }
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+	mods {
+		"rottomelevador" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	modImplementation "software.bernie.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolib_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+--- .jar generados ---
+===== FIN DIAGNOSTICO =====
