@@ -1,0 +1,159 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
+
+> Task :compileJava NO-SOURCE
+> Task :processResources
+> Task :classes
+> Task :compileClientJava
+> Task :processClientResources
+> Task :jar
+> Task :clientClasses
+> Task :compileTestJava NO-SOURCE
+> Task :processIncludeJars
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :validateAccessWidener NO-SOURCE
+> Task :check UP-TO-DATE
+> Task :remapJar
+> Task :remapSourcesJar SKIPPED
+> Task :assemble
+> Task :build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798328869349.json
+
+BUILD SUCCESSFUL in 22s
+6 actionable tasks: 6 executed
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./LEEME.md
+./build.gradle
+./generar_mapas.py
+./gradle.properties
+./settings.gradle
+./src/client/java/com/ng/incursionvfx/IncursionClientMod.java
+./src/client/java/com/ng/incursionvfx/IncursionShaders.java
+./src/client/java/com/ng/incursionvfx/IncursionSkyRenderer.java
+./src/client/java/com/ng/incursionvfx/IncursionState.java
+./src/client/java/com/ng/incursionvfx/mixin/CameraMixin.java
+./src/client/java/com/ng/incursionvfx/mixin/FogRendererMixin.java
+./src/client/resources/assets/incursionvfx/shaders/core/incursion_sky.fsh
+./src/client/resources/assets/incursionvfx/shaders/core/incursion_sky.json
+./src/client/resources/assets/incursionvfx/shaders/core/incursion_sky.vsh
+./src/client/resources/assets/incursionvfx/textures/planet/invader.png
+./src/client/resources/assets/incursionvfx/textures/planet/invader_height.png
+./src/client/resources/assets/incursionvfx/textures/planet/overworld.png
+./src/client/resources/assets/incursionvfx/textures/planet/overworld_height.png
+./src/client/resources/incursionvfx.mixins.json
+./src/main/resources/fabric.mod.json
+./vista_previa.py
+--- build.gradle ---
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+group = 'com.ng'
+version = '1.2.0'
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        incursionvfx {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+repositories { mavenCentral() }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.10'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.1+1.21.1'
+}
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+build/resources/client/assets/incursionvfx/shaders/core/incursion_sky.fsh
+build/resources/client/assets/incursionvfx/shaders/core/incursion_sky.json
+build/resources/client/assets/incursionvfx/shaders/core/incursion_sky.vsh
+build/resources/client/assets/incursionvfx/textures/planet/invader.png
+build/resources/client/assets/incursionvfx/textures/planet/invader_height.png
+build/resources/client/assets/incursionvfx/textures/planet/overworld.png
+build/resources/client/assets/incursionvfx/textures/planet/overworld_height.png
+build/resources/client/incursionvfx.mixins.json
+build/resources/main/fabric.mod.json
+--- .jar generados ---
+## /tmp/proj/build/devlibs/incursionvfx-1.2.0-dev.jar
+Archive:  /tmp/proj/build/devlibs/incursionvfx-1.2.0-dev.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-26 23:48   META-INF/
+       25  2026-12-26 23:48   META-INF/MANIFEST.MF
+      437  2026-12-26 23:48   fabric.mod.json
+        0  2026-12-26 23:48   com/
+        0  2026-12-26 23:48   com/ng/
+        0  2026-12-26 23:48   com/ng/incursionvfx/
+     9762  2026-12-26 23:48   com/ng/incursionvfx/IncursionSkyRenderer.class
+     3934  2026-12-26 23:48   com/ng/incursionvfx/IncursionShaders.class
+     3498  2026-12-26 23:48   com/ng/incursionvfx/IncursionState.class
+     4751  2026-12-26 23:48   com/ng/incursionvfx/IncursionClientMod$Sync.class
+     2616  2026-12-26 23:48   com/ng/incursionvfx/IncursionSkyRenderer$Snapshot.class
+     8802  2026-12-26 23:48   com/ng/incursionvfx/IncursionClientMod.class
+        0  2026-12-26 23:48   com/ng/incursionvfx/mixin/
+     3058  2026-12-26 23:48   com/ng/incursionvfx/mixin/FogRendererMixin.class
+     2290  2026-12-26 23:48   com/ng/incursionvfx/mixin/CameraMixin.class
+     1018  2026-12-26 23:48   client-incursionvfx-refmap.json
+      189  2026-12-26 23:48   incursionvfx.mixins.json
+        0  2026-12-26 23:48   assets/
+        0  2026-12-26 23:48   assets/incursionvfx/
+        0  2026-12-26 23:48   assets/incursionvfx/shaders/
+        0  2026-12-26 23:48   assets/incursionvfx/shaders/core/
+      366  2026-12-26 23:48   assets/incursionvfx/shaders/core/incursion_sky.vsh
+     1408  2026-12-26 23:48   assets/incursionvfx/shaders/core/incursion_sky.json
+    18802  2026-12-26 23:48   assets/incursionvfx/shaders/core/incursion_sky.fsh
+        0  2026-12-26 23:48   assets/incursionvfx/textures/
+        0  2026-12-26 23:48   assets/incursionvfx/textures/planet/
+   236570  2026-12-26 23:48   assets/incursionvfx/textures/planet/invader_height.png
+## /tmp/proj/build/libs/incursionvfx-1.2.0.jar
+Archive:  /tmp/proj/build/libs/incursionvfx-1.2.0.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1315  1980-01-01 00:00   META-INF/MANIFEST.MF
+        0  1980-01-01 00:00   META-INF/
+        0  1980-01-01 00:00   assets/
+        0  1980-01-01 00:00   assets/incursionvfx/
+        0  1980-01-01 00:00   assets/incursionvfx/shaders/
+        0  1980-01-01 00:00   assets/incursionvfx/shaders/core/
+    18802  1980-01-01 00:00   assets/incursionvfx/shaders/core/incursion_sky.fsh
+     1408  1980-01-01 00:00   assets/incursionvfx/shaders/core/incursion_sky.json
+      366  1980-01-01 00:00   assets/incursionvfx/shaders/core/incursion_sky.vsh
+        0  1980-01-01 00:00   assets/incursionvfx/textures/
+        0  1980-01-01 00:00   assets/incursionvfx/textures/planet/
+  1097475  1980-01-01 00:00   assets/incursionvfx/textures/planet/invader.png
+   236570  1980-01-01 00:00   assets/incursionvfx/textures/planet/invader_height.png
+  1173375  1980-01-01 00:00   assets/incursionvfx/textures/planet/overworld.png
+   228132  1980-01-01 00:00   assets/incursionvfx/textures/planet/overworld_height.png
+     1018  1980-01-01 00:00   client-incursionvfx-refmap.json
+        0  1980-01-01 00:00   com/
+        0  1980-01-01 00:00   com/ng/
+        0  1980-01-01 00:00   com/ng/incursionvfx/
+     4617  1980-01-01 00:00   com/ng/incursionvfx/IncursionClientMod$Sync.class
+     8836  1980-01-01 00:00   com/ng/incursionvfx/IncursionClientMod.class
+     3957  1980-01-01 00:00   com/ng/incursionvfx/IncursionShaders.class
+     2716  1980-01-01 00:00   com/ng/incursionvfx/IncursionSkyRenderer$Snapshot.class
+     9415  1980-01-01 00:00   com/ng/incursionvfx/IncursionSkyRenderer.class
+     3781  1980-01-01 00:00   com/ng/incursionvfx/IncursionState.class
+        0  1980-01-01 00:00   com/ng/incursionvfx/mixin/
+     2453  1980-01-01 00:00   com/ng/incursionvfx/mixin/CameraMixin.class
+===== FIN DIAGNOSTICO =====
