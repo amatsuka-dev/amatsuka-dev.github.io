@@ -6,13 +6,15 @@ Fabric Loom: 1.9.2
 :remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
-/tmp/proj/src/main/java/com/espejo/client/EditorCliente.java:554: error: variable d is already defined in method dibujar(WorldRenderContext)
-                    for(Direction d:Direction.values())if(!mc.world.getBlockState(q.offset(d)).isOpaque()){visible=true;break;}
-                                  ^
+/tmp/proj/src/main/java/com/espejo/client/PanelEditor.java:510: error: cannot find symbol
+            if (EditorCliente.modoCompletas && EditorCliente.completas.isEmpty()) EditorCliente.pedirCompletas();
+                                                                                               ^
+  symbol:   method pedirCompletas()
+  location: class EditorCliente
 1 error
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798407685633.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798413581903.json
 
 [Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
 
@@ -21,16 +23,18 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileJava'.
 > Compilation failed; see the compiler output below.
-  /tmp/proj/src/main/java/com/espejo/client/EditorCliente.java:554: error: variable d is already defined in method dibujar(WorldRenderContext)
-                      for(Direction d:Direction.values())if(!mc.world.getBlockState(q.offset(d)).isOpaque()){visible=true;break;}
-                                    ^
+  /tmp/proj/src/main/java/com/espejo/client/PanelEditor.java:510: error: cannot find symbol
+              if (EditorCliente.modoCompletas && EditorCliente.completas.isEmpty()) EditorCliente.pedirCompletas();
+                                                                                                 ^
+    symbol:   method pedirCompletas()
+    location: class EditorCliente
   1 error
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 16s
+BUILD FAILED in 20s
 1 actionable task: 1 executed
 
 ===== DIAGNOSTICO =====
@@ -46,6 +50,7 @@ BUILD FAILED in 16s
 ./src/main/java/com/espejo/Biomas.java
 ./src/main/java/com/espejo/BloquesColor.java
 ./src/main/java/com/espejo/Comandos.java
+./src/main/java/com/espejo/Completas.java
 ./src/main/java/com/espejo/ConstructorRapido.java
 ./src/main/java/com/espejo/Copia.java
 ./src/main/java/com/espejo/Degradado.java
@@ -53,6 +58,7 @@ BUILD FAILED in 16s
 ./src/main/java/com/espejo/Espejo.java
 ./src/main/java/com/espejo/EspejoItem.java
 ./src/main/java/com/espejo/EspejoMod.java
+./src/main/java/com/espejo/Estructuras.java
 ./src/main/java/com/espejo/Estudio.java
 ./src/main/java/com/espejo/Geometria.java
 ./src/main/java/com/espejo/Guias.java
@@ -81,9 +87,13 @@ BUILD FAILED in 16s
 ./src/main/java/com/espejo/client/Marcador.java
 ./src/main/java/com/espejo/client/PanelEditor.java
 ./src/main/java/com/espejo/client/ShaderEstudio.java
+./src/main/java/com/espejo/client/VistaBiomas.java
 ./src/main/java/com/espejo/client/VistaSecciones.java
 ./src/main/java/com/espejo/mixin/BlockItemMixin.java
 ./src/main/java/com/espejo/mixin/MouseMixin.java
+./src/main/java/javac.20261227_175041.args
+./src/main/java/javac.20261227_180424.args
+./src/main/java/javac.20261227_180939.args
 ./src/main/resources/amatmirror.mixins.json
 ./src/main/resources/assets/amatmirror/blockstates/bloque_invisible.json
 ./src/main/resources/assets/amatmirror/blockstates/color_amarillo.json
@@ -163,27 +173,22 @@ BUILD FAILED in 16s
 ./src/main/resources/assets/amatmirror/textures/block/color_rojo.png
 ./src/main/resources/assets/amatmirror/textures/block/color_rosa.png
 ./src/main/resources/assets/amatmirror/textures/block/color_verde.png
-./src/main/resources/data/amatmirror/loot_table/blocks/color_amarillo.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_azul.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_blanco.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_celeste.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_cian.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_gris.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_gris_claro.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_lima.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_magenta.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_marron.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_morado.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_naranja.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_negro.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_rojo.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_rosa.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_verde.json
-./src/main/resources/fabric.mod.json
-./tools/ComprobarFuentes.java
-./tools/ProbarEstudio.java
-./tools/ProbarLua.java
-./tools/ProbarMotor.java
+./src/main/resources/assets/amatmirror/textures/gui/tab0.png
+./src/main/resources/assets/amatmirror/textures/gui/tab1.png
+./src/main/resources/assets/amatmirror/textures/gui/tab10.png
+./src/main/resources/assets/amatmirror/textures/gui/tab11.png
+./src/main/resources/assets/amatmirror/textures/gui/tab12.png
+./src/main/resources/assets/amatmirror/textures/gui/tab2.png
+./src/main/resources/assets/amatmirror/textures/gui/tab3.png
+./src/main/resources/assets/amatmirror/textures/gui/tab4.png
+./src/main/resources/assets/amatmirror/textures/gui/tab5.png
+./src/main/resources/assets/amatmirror/textures/gui/tab6.png
+./src/main/resources/assets/amatmirror/textures/gui/tab7.png
+./src/main/resources/assets/amatmirror/textures/gui/tab8.png
+./src/main/resources/assets/amatmirror/textures/gui/tab9.png
+./src/main/resources/assets/amatmirror/textures/gui/tool0.png
+./src/main/resources/assets/amatmirror/textures/gui/tool1.png
+./src/main/resources/assets/amatmirror/textures/gui/tool2.png
 --- build.gradle ---
 plugins {
     id 'fabric-loom' version "${loom_version}"
