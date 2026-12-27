@@ -1,0 +1,221 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
+
+> Task :compileJava
+/tmp/proj/src/main/java/com/espejo/client/EditorCliente.java:554: error: variable d is already defined in method dibujar(WorldRenderContext)
+                    for(Direction d:Direction.values())if(!mc.world.getBlockState(q.offset(d)).isOpaque()){visible=true;break;}
+                                  ^
+1 error
+
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798407685633.json
+
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /tmp/proj/src/main/java/com/espejo/client/EditorCliente.java:554: error: variable d is already defined in method dibujar(WorldRenderContext)
+                      for(Direction d:Direction.values())if(!mc.world.getBlockState(q.offset(d)).isOpaque()){visible=true;break;}
+                                    ^
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 16s
+1 actionable task: 1 executed
+
+===== DIAGNOSTICO =====
+--- Archivos que recibio GitHub ---
+./COMPILAR_WINDOWS.bat
+./LEEME.txt
+./MATRIZ_HERRAMIENTAS.md
+./NUEVO_2.0.txt
+./NUEVO_3.0.txt
+./build.gradle
+./gradle.properties
+./settings.gradle
+./src/main/java/com/espejo/Biomas.java
+./src/main/java/com/espejo/BloquesColor.java
+./src/main/java/com/espejo/Comandos.java
+./src/main/java/com/espejo/ConstructorRapido.java
+./src/main/java/com/espejo/Copia.java
+./src/main/java/com/espejo/Degradado.java
+./src/main/java/com/espejo/Editor.java
+./src/main/java/com/espejo/Espejo.java
+./src/main/java/com/espejo/EspejoItem.java
+./src/main/java/com/espejo/EspejoMod.java
+./src/main/java/com/espejo/Estudio.java
+./src/main/java/com/espejo/Geometria.java
+./src/main/java/com/espejo/Guias.java
+./src/main/java/com/espejo/Herramientas.java
+./src/main/java/com/espejo/Invisible.java
+./src/main/java/com/espejo/MapaAlturas.java
+./src/main/java/com/espejo/Marcos.java
+./src/main/java/com/espejo/Modo.java
+./src/main/java/com/espejo/MotorLua.java
+./src/main/java/com/espejo/MotorVoxel.java
+./src/main/java/com/espejo/Mundo.java
+./src/main/java/com/espejo/Notas.java
+./src/main/java/com/espejo/Obras.java
+./src/main/java/com/espejo/Pestana.java
+./src/main/java/com/espejo/PincelesAvanzados.java
+./src/main/java/com/espejo/Plantillas.java
+./src/main/java/com/espejo/Red.java
+./src/main/java/com/espejo/Sesion.java
+./src/main/java/com/espejo/Transformar.java
+./src/main/java/com/espejo/VaritaItem.java
+./src/main/java/com/espejo/client/Analisis.java
+./src/main/java/com/espejo/client/CampoEstudio.java
+./src/main/java/com/espejo/client/ConstruccionCliente.java
+./src/main/java/com/espejo/client/EditorCliente.java
+./src/main/java/com/espejo/client/Estilo.java
+./src/main/java/com/espejo/client/Marcador.java
+./src/main/java/com/espejo/client/PanelEditor.java
+./src/main/java/com/espejo/client/ShaderEstudio.java
+./src/main/java/com/espejo/client/VistaSecciones.java
+./src/main/java/com/espejo/mixin/BlockItemMixin.java
+./src/main/java/com/espejo/mixin/MouseMixin.java
+./src/main/resources/amatmirror.mixins.json
+./src/main/resources/assets/amatmirror/blockstates/bloque_invisible.json
+./src/main/resources/assets/amatmirror/blockstates/color_amarillo.json
+./src/main/resources/assets/amatmirror/blockstates/color_azul.json
+./src/main/resources/assets/amatmirror/blockstates/color_blanco.json
+./src/main/resources/assets/amatmirror/blockstates/color_celeste.json
+./src/main/resources/assets/amatmirror/blockstates/color_cian.json
+./src/main/resources/assets/amatmirror/blockstates/color_gris.json
+./src/main/resources/assets/amatmirror/blockstates/color_gris_claro.json
+./src/main/resources/assets/amatmirror/blockstates/color_lima.json
+./src/main/resources/assets/amatmirror/blockstates/color_magenta.json
+./src/main/resources/assets/amatmirror/blockstates/color_marron.json
+./src/main/resources/assets/amatmirror/blockstates/color_morado.json
+./src/main/resources/assets/amatmirror/blockstates/color_naranja.json
+./src/main/resources/assets/amatmirror/blockstates/color_negro.json
+./src/main/resources/assets/amatmirror/blockstates/color_rojo.json
+./src/main/resources/assets/amatmirror/blockstates/color_rosa.json
+./src/main/resources/assets/amatmirror/blockstates/color_verde.json
+./src/main/resources/assets/amatmirror/lang/en_us.json
+./src/main/resources/assets/amatmirror/lang/es_ar.json
+./src/main/resources/assets/amatmirror/lang/es_es.json
+./src/main/resources/assets/amatmirror/lang/es_mx.json
+./src/main/resources/assets/amatmirror/models/block/bloque_invisible.json
+./src/main/resources/assets/amatmirror/models/block/color_amarillo.json
+./src/main/resources/assets/amatmirror/models/block/color_azul.json
+./src/main/resources/assets/amatmirror/models/block/color_base.json
+./src/main/resources/assets/amatmirror/models/block/color_blanco.json
+./src/main/resources/assets/amatmirror/models/block/color_celeste.json
+./src/main/resources/assets/amatmirror/models/block/color_cian.json
+./src/main/resources/assets/amatmirror/models/block/color_gris.json
+./src/main/resources/assets/amatmirror/models/block/color_gris_claro.json
+./src/main/resources/assets/amatmirror/models/block/color_lima.json
+./src/main/resources/assets/amatmirror/models/block/color_magenta.json
+./src/main/resources/assets/amatmirror/models/block/color_marron.json
+./src/main/resources/assets/amatmirror/models/block/color_morado.json
+./src/main/resources/assets/amatmirror/models/block/color_naranja.json
+./src/main/resources/assets/amatmirror/models/block/color_negro.json
+./src/main/resources/assets/amatmirror/models/block/color_rojo.json
+./src/main/resources/assets/amatmirror/models/block/color_rosa.json
+./src/main/resources/assets/amatmirror/models/block/color_verde.json
+./src/main/resources/assets/amatmirror/models/item/bloque_invisible.json
+./src/main/resources/assets/amatmirror/models/item/color_amarillo.json
+./src/main/resources/assets/amatmirror/models/item/color_azul.json
+./src/main/resources/assets/amatmirror/models/item/color_blanco.json
+./src/main/resources/assets/amatmirror/models/item/color_celeste.json
+./src/main/resources/assets/amatmirror/models/item/color_cian.json
+./src/main/resources/assets/amatmirror/models/item/color_gris.json
+./src/main/resources/assets/amatmirror/models/item/color_gris_claro.json
+./src/main/resources/assets/amatmirror/models/item/color_lima.json
+./src/main/resources/assets/amatmirror/models/item/color_magenta.json
+./src/main/resources/assets/amatmirror/models/item/color_marron.json
+./src/main/resources/assets/amatmirror/models/item/color_morado.json
+./src/main/resources/assets/amatmirror/models/item/color_naranja.json
+./src/main/resources/assets/amatmirror/models/item/color_negro.json
+./src/main/resources/assets/amatmirror/models/item/color_rojo.json
+./src/main/resources/assets/amatmirror/models/item/color_rosa.json
+./src/main/resources/assets/amatmirror/models/item/color_verde.json
+./src/main/resources/assets/amatmirror/models/item/espejo.json
+./src/main/resources/assets/amatmirror/models/item/varita.json
+./src/main/resources/assets/amatmirror/shaders/core/seleccion.fsh
+./src/main/resources/assets/amatmirror/shaders/core/seleccion.json
+./src/main/resources/assets/amatmirror/shaders/core/seleccion.vsh
+./src/main/resources/assets/amatmirror/textures/block/bloque_invisible.png
+./src/main/resources/assets/amatmirror/textures/block/color_amarillo.png
+./src/main/resources/assets/amatmirror/textures/block/color_azul.png
+./src/main/resources/assets/amatmirror/textures/block/color_blanco.png
+./src/main/resources/assets/amatmirror/textures/block/color_celeste.png
+./src/main/resources/assets/amatmirror/textures/block/color_cian.png
+./src/main/resources/assets/amatmirror/textures/block/color_gris.png
+./src/main/resources/assets/amatmirror/textures/block/color_gris_claro.png
+./src/main/resources/assets/amatmirror/textures/block/color_lima.png
+./src/main/resources/assets/amatmirror/textures/block/color_magenta.png
+./src/main/resources/assets/amatmirror/textures/block/color_marron.png
+./src/main/resources/assets/amatmirror/textures/block/color_morado.png
+./src/main/resources/assets/amatmirror/textures/block/color_naranja.png
+./src/main/resources/assets/amatmirror/textures/block/color_negro.png
+./src/main/resources/assets/amatmirror/textures/block/color_rojo.png
+./src/main/resources/assets/amatmirror/textures/block/color_rosa.png
+./src/main/resources/assets/amatmirror/textures/block/color_verde.png
+./src/main/resources/data/amatmirror/loot_table/blocks/color_amarillo.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_azul.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_blanco.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_celeste.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_cian.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_gris.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_gris_claro.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_lima.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_magenta.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_marron.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_morado.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_naranja.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_negro.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_rojo.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_rosa.json
+./src/main/resources/data/amatmirror/loot_table/blocks/color_verde.json
+./src/main/resources/fabric.mod.json
+./tools/ComprobarFuentes.java
+./tools/ProbarEstudio.java
+./tools/ProbarLua.java
+./tools/ProbarMotor.java
+--- build.gradle ---
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+}
+
+base { archivesName = "AmatMirror" }
+
+repositories { mavenCentral() }
+
+dependencies {
+    implementation "org.luaj:luaj-jse:3.0.1"
+    include "org.luaj:luaj-jse:3.0.1"
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+    def version = project.version
+    inputs.property "version", version
+    filesMatching("fabric.mod.json") { expand "version": version }
+}
+
+tasks.withType(JavaCompile).configureEach { it.options.release = 21 }
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+--- Version de Gradle ---
+Gradle 8.12.1
+--- Recursos procesados ---
+--- .jar generados ---
+===== FIN DIAGNOSTICO =====
