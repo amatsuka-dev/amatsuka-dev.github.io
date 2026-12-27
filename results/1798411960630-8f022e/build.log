@@ -1,17 +1,16 @@
-To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.4/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 
 > Configure project :
-Fabric Loom: 1.17.21
-
-duplicate input class net/fabricmc/fabric/mixin/tag/package-info, from /home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-convention-tags-v2/2.12.0+c3656daa19/164fe01e6867332061725744e5ff97637e376252/fabric-convention-tags-v2-2.12.0+c3656daa19.jar and /home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-tag-api-v1/1.3.1+1eb36c0719/1bf87cb97360251988e24a68907157a5c5f6636e/fabric-tag-api-v1-1.3.1+1eb36c0719.jar
+Fabric Loom: 1.9.2
+:remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
 > Task :processResources
 > Task :classes
 > Task :jar
-> Task :processIncludeJars
 > Task :compileTestJava NO-SOURCE
+> Task :processIncludeJars
 > Task :processTestResources NO-SOURCE
 > Task :testClasses UP-TO-DATE
 > Task :test NO-SOURCE
@@ -21,42 +20,63 @@ duplicate input class net/fabricmc/fabric/mixin/tag/package-info, from /home/run
 > Task :remapSourcesJar SKIPPED
 > Task :assemble
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798364491410.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798411983788.json
 
-BUILD SUCCESSFUL in 32s
+BUILD SUCCESSFUL in 18s
 5 actionable tasks: 5 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
 
 ===== DIAGNOSTICO =====
 --- Archivos que recibio GitHub ---
+./COMPILAR_WINDOWS.bat
 ./LEEME.txt
+./MATRIZ_HERRAMIENTAS.md
+./NUEVO_2.0.txt
+./NUEVO_3.0.txt
 ./build.gradle
 ./gradle.properties
 ./settings.gradle
+./src/main/java/com/espejo/Biomas.java
 ./src/main/java/com/espejo/BloquesColor.java
 ./src/main/java/com/espejo/Comandos.java
+./src/main/java/com/espejo/Completas.java
+./src/main/java/com/espejo/ConstructorRapido.java
 ./src/main/java/com/espejo/Copia.java
 ./src/main/java/com/espejo/Degradado.java
 ./src/main/java/com/espejo/Editor.java
 ./src/main/java/com/espejo/Espejo.java
 ./src/main/java/com/espejo/EspejoItem.java
 ./src/main/java/com/espejo/EspejoMod.java
+./src/main/java/com/espejo/Estructuras.java
+./src/main/java/com/espejo/Estudio.java
+./src/main/java/com/espejo/Geometria.java
 ./src/main/java/com/espejo/Guias.java
+./src/main/java/com/espejo/Herramientas.java
 ./src/main/java/com/espejo/Invisible.java
+./src/main/java/com/espejo/MapaAlturas.java
 ./src/main/java/com/espejo/Marcos.java
 ./src/main/java/com/espejo/Modo.java
+./src/main/java/com/espejo/MotorLua.java
+./src/main/java/com/espejo/MotorVoxel.java
 ./src/main/java/com/espejo/Mundo.java
+./src/main/java/com/espejo/Notas.java
 ./src/main/java/com/espejo/Obras.java
 ./src/main/java/com/espejo/Pestana.java
+./src/main/java/com/espejo/PincelesAvanzados.java
+./src/main/java/com/espejo/Plantillas.java
 ./src/main/java/com/espejo/Red.java
 ./src/main/java/com/espejo/Sesion.java
 ./src/main/java/com/espejo/Transformar.java
 ./src/main/java/com/espejo/VaritaItem.java
 ./src/main/java/com/espejo/client/Analisis.java
+./src/main/java/com/espejo/client/CampoEstudio.java
+./src/main/java/com/espejo/client/ConstruccionCliente.java
 ./src/main/java/com/espejo/client/EditorCliente.java
 ./src/main/java/com/espejo/client/Estilo.java
 ./src/main/java/com/espejo/client/Marcador.java
 ./src/main/java/com/espejo/client/PanelEditor.java
+./src/main/java/com/espejo/client/ShaderEstudio.java
+./src/main/java/com/espejo/client/VistaBiomas.java
+./src/main/java/com/espejo/client/VistaSecciones.java
 ./src/main/java/com/espejo/mixin/BlockItemMixin.java
 ./src/main/java/com/espejo/mixin/MouseMixin.java
 ./src/main/resources/amatmirror.mixins.json
@@ -118,6 +138,9 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 ./src/main/resources/assets/amatmirror/models/item/color_verde.json
 ./src/main/resources/assets/amatmirror/models/item/espejo.json
 ./src/main/resources/assets/amatmirror/models/item/varita.json
+./src/main/resources/assets/amatmirror/shaders/core/seleccion.fsh
+./src/main/resources/assets/amatmirror/shaders/core/seleccion.json
+./src/main/resources/assets/amatmirror/shaders/core/seleccion.vsh
 ./src/main/resources/assets/amatmirror/textures/block/bloque_invisible.png
 ./src/main/resources/assets/amatmirror/textures/block/color_amarillo.png
 ./src/main/resources/assets/amatmirror/textures/block/color_azul.png
@@ -135,31 +158,37 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 ./src/main/resources/assets/amatmirror/textures/block/color_rojo.png
 ./src/main/resources/assets/amatmirror/textures/block/color_rosa.png
 ./src/main/resources/assets/amatmirror/textures/block/color_verde.png
-./src/main/resources/data/amatmirror/loot_table/blocks/color_amarillo.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_azul.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_blanco.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_celeste.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_cian.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_gris.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_gris_claro.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_lima.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_magenta.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_marron.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_morado.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_naranja.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_negro.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_rojo.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_rosa.json
-./src/main/resources/data/amatmirror/loot_table/blocks/color_verde.json
-./src/main/resources/fabric.mod.json
+./src/main/resources/assets/amatmirror/textures/gui/tab0.png
+./src/main/resources/assets/amatmirror/textures/gui/tab1.png
+./src/main/resources/assets/amatmirror/textures/gui/tab10.png
+./src/main/resources/assets/amatmirror/textures/gui/tab11.png
+./src/main/resources/assets/amatmirror/textures/gui/tab12.png
+./src/main/resources/assets/amatmirror/textures/gui/tab2.png
+./src/main/resources/assets/amatmirror/textures/gui/tab3.png
+./src/main/resources/assets/amatmirror/textures/gui/tab4.png
+./src/main/resources/assets/amatmirror/textures/gui/tab5.png
+./src/main/resources/assets/amatmirror/textures/gui/tab6.png
+./src/main/resources/assets/amatmirror/textures/gui/tab7.png
+./src/main/resources/assets/amatmirror/textures/gui/tab8.png
+./src/main/resources/assets/amatmirror/textures/gui/tab9.png
+./src/main/resources/assets/amatmirror/textures/gui/tool0.png
+./src/main/resources/assets/amatmirror/textures/gui/tool1.png
+./src/main/resources/assets/amatmirror/textures/gui/tool2.png
+./src/main/resources/assets/amatmirror/textures/gui/tool3.png
+./src/main/resources/assets/amatmirror/textures/gui/tool4.png
+./src/main/resources/assets/amatmirror/textures/gui/tool5.png
 --- build.gradle ---
 plugins {
-    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+    id 'fabric-loom' version "${loom_version}"
 }
 
 base { archivesName = "AmatMirror" }
 
+repositories { mavenCentral() }
+
 dependencies {
+    implementation "org.luaj:luaj-jse:3.0.1"
+    include "org.luaj:luaj-jse:3.0.1"
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
@@ -179,7 +208,7 @@ java {
     targetCompatibility = JavaVersion.VERSION_21
 }
 --- Version de Gradle ---
-Gradle 9.9.4
+Gradle 8.12.1
 --- Recursos procesados ---
 build/resources/main/amatmirror.mixins.json
 build/resources/main/assets/amatmirror/blockstates/bloque_invisible.json
@@ -240,6 +269,9 @@ build/resources/main/assets/amatmirror/models/item/color_rosa.json
 build/resources/main/assets/amatmirror/models/item/color_verde.json
 build/resources/main/assets/amatmirror/models/item/espejo.json
 build/resources/main/assets/amatmirror/models/item/varita.json
+build/resources/main/assets/amatmirror/shaders/core/seleccion.fsh
+build/resources/main/assets/amatmirror/shaders/core/seleccion.json
+build/resources/main/assets/amatmirror/shaders/core/seleccion.vsh
 build/resources/main/assets/amatmirror/textures/block/bloque_invisible.png
 build/resources/main/assets/amatmirror/textures/block/color_amarillo.png
 build/resources/main/assets/amatmirror/textures/block/color_azul.png
@@ -257,6 +289,28 @@ build/resources/main/assets/amatmirror/textures/block/color_negro.png
 build/resources/main/assets/amatmirror/textures/block/color_rojo.png
 build/resources/main/assets/amatmirror/textures/block/color_rosa.png
 build/resources/main/assets/amatmirror/textures/block/color_verde.png
+build/resources/main/assets/amatmirror/textures/gui/tab0.png
+build/resources/main/assets/amatmirror/textures/gui/tab1.png
+build/resources/main/assets/amatmirror/textures/gui/tab10.png
+build/resources/main/assets/amatmirror/textures/gui/tab11.png
+build/resources/main/assets/amatmirror/textures/gui/tab12.png
+build/resources/main/assets/amatmirror/textures/gui/tab2.png
+build/resources/main/assets/amatmirror/textures/gui/tab3.png
+build/resources/main/assets/amatmirror/textures/gui/tab4.png
+build/resources/main/assets/amatmirror/textures/gui/tab5.png
+build/resources/main/assets/amatmirror/textures/gui/tab6.png
+build/resources/main/assets/amatmirror/textures/gui/tab7.png
+build/resources/main/assets/amatmirror/textures/gui/tab8.png
+build/resources/main/assets/amatmirror/textures/gui/tab9.png
+build/resources/main/assets/amatmirror/textures/gui/tool0.png
+build/resources/main/assets/amatmirror/textures/gui/tool1.png
+build/resources/main/assets/amatmirror/textures/gui/tool2.png
+build/resources/main/assets/amatmirror/textures/gui/tool3.png
+build/resources/main/assets/amatmirror/textures/gui/tool4.png
+build/resources/main/assets/amatmirror/textures/gui/tool5.png
+build/resources/main/assets/amatmirror/textures/gui/tool6.png
+build/resources/main/assets/amatmirror/textures/gui/tool7.png
+build/resources/main/assets/amatmirror/textures/gui/tool8.png
 build/resources/main/data/amatmirror/loot_table/blocks/color_amarillo.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_azul.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_blanco.json
@@ -275,44 +329,47 @@ build/resources/main/data/amatmirror/loot_table/blocks/color_rosa.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_verde.json
 build/resources/main/fabric.mod.json
 --- .jar generados ---
-## /tmp/proj/build/devlibs/AmatMirror-1.5.0-dev.jar
-Archive:  /tmp/proj/build/devlibs/AmatMirror-1.5.0-dev.jar
+## /tmp/proj/build/devlibs/AmatMirror-3.0.0-dev.jar
+Archive:  /tmp/proj/build/devlibs/AmatMirror-3.0.0-dev.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  1980-02-01 00:00   META-INF/
-       25  1980-02-01 00:00   META-INF/MANIFEST.MF
-        0  1980-02-01 00:00   com/
-        0  1980-02-01 00:00   com/espejo/
-     4641  1980-02-01 00:00   com/espejo/BloquesColor.class
-    10986  1980-02-01 00:00   com/espejo/Comandos.class
-     1838  1980-02-01 00:00   com/espejo/Copia.class
-      582  1980-02-01 00:00   com/espejo/Degradado.class
-    10464  1980-02-01 00:00   com/espejo/Editor.class
-     2187  1980-02-01 00:00   com/espejo/Espejo$Reflejo.class
-     8769  1980-02-01 00:00   com/espejo/Espejo.class
-     2804  1980-02-01 00:00   com/espejo/EspejoItem.class
-     7638  1980-02-01 00:00   com/espejo/EspejoMod.class
-     4310  1980-02-01 00:00   com/espejo/Guias.class
-     4245  1980-02-01 00:00   com/espejo/Invisible.class
-     1998  1980-02-01 00:00   com/espejo/Marcos$Pendiente.class
-     4907  1980-02-01 00:00   com/espejo/Marcos.class
-     1426  1980-02-01 00:00   com/espejo/Modo.class
-     2667  1980-02-01 00:00   com/espejo/Mundo.class
-      812  1980-02-01 00:00   com/espejo/Obras$1.class
-    15529  1980-02-01 00:00   com/espejo/Obras.class
-     3388  1980-02-01 00:00   com/espejo/Pestana.class
-     3963  1980-02-01 00:00   com/espejo/Red$Accion.class
-     1599  1980-02-01 00:00   com/espejo/Red$Bloque.class
-     6260  1980-02-01 00:00   com/espejo/Red$Estado.class
-     5538  1980-02-01 00:00   com/espejo/Red$Obra.class
-     1246  1980-02-01 00:00   com/espejo/Red.class
-## /tmp/proj/build/libs/AmatMirror-1.5.0.jar
-Archive:  /tmp/proj/build/libs/AmatMirror-1.5.0.jar
+        0  2026-12-27 22:53   META-INF/
+       25  2026-12-27 22:53   META-INF/MANIFEST.MF
+        0  2026-12-27 22:53   com/
+        0  2026-12-27 22:53   com/espejo/
+     5726  2026-12-27 22:53   com/espejo/Red$Obra.class
+     1838  2026-12-27 22:53   com/espejo/Copia.class
+     2342  2026-12-27 22:53   com/espejo/Red.class
+     3716  2026-12-27 22:53   com/espejo/Red$Progreso.class
+      848  2026-12-27 22:53   com/espejo/ConstructorRapido$1.class
+    10353  2026-12-27 22:53   com/espejo/Plantillas.class
+     1087  2026-12-27 22:53   com/espejo/MotorLua$2.class
+     6742  2026-12-27 22:53   com/espejo/Red$Pincel.class
+    15490  2026-12-27 22:53   com/espejo/Herramientas.class
+    26192  2026-12-27 22:53   com/espejo/Obras.class
+     4641  2026-12-27 22:53   com/espejo/BloquesColor.class
+     6091  2026-12-27 22:53   com/espejo/PincelesAvanzados.class
+     4569  2026-12-27 22:53   com/espejo/Red$Trazado.class
+     1436  2026-12-27 22:53   com/espejo/VaritaItem.class
+     6323  2026-12-27 22:53   com/espejo/Transformar.class
+    10228  2026-12-27 22:53   com/espejo/Espejo.class
+     4907  2026-12-27 22:53   com/espejo/Marcos.class
+     6975  2026-12-27 22:53   com/espejo/Red$Proyecto.class
+     3930  2026-12-27 22:53   com/espejo/MotorVoxel.class
+     3989  2026-12-27 22:53   com/espejo/Red$Accion.class
+     7638  2026-12-27 22:53   com/espejo/EspejoMod.class
+     1426  2026-12-27 22:53   com/espejo/Modo.class
+     4676  2026-12-27 22:53   com/espejo/Red$Estructuras.class
+## /tmp/proj/build/libs/AmatMirror-3.0.0.jar
+Archive:  /tmp/proj/build/libs/AmatMirror-3.0.0.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-      416  1980-01-01 00:00   META-INF/MANIFEST.MF
+      415  1980-01-01 00:00   META-INF/MANIFEST.MF
+      786  1980-01-01 00:00   AmatMirror-refmap.json
         0  1980-01-01 00:00   META-INF/
-      197  1980-01-01 00:00   amatmirror.mixins.json
+        0  1980-01-01 00:00   META-INF/jars/
+   359968  1980-01-01 00:00   META-INF/jars/luaj-jse-3.0.1.jar
+      250  1980-01-01 00:00   amatmirror.mixins.json
         0  1980-01-01 00:00   assets/
         0  1980-01-01 00:00   assets/amatmirror/
         0  1980-01-01 00:00   assets/amatmirror/blockstates/
@@ -334,7 +391,35 @@ Archive:  /tmp/proj/build/libs/AmatMirror-1.5.0.jar
        75  1980-01-01 00:00   assets/amatmirror/blockstates/color_rosa.json
        76  1980-01-01 00:00   assets/amatmirror/blockstates/color_verde.json
         0  1980-01-01 00:00   assets/amatmirror/lang/
-     1240  1980-01-01 00:00   assets/amatmirror/lang/en_us.json
-     1240  1980-01-01 00:00   assets/amatmirror/lang/es_ar.json
-     1240  1980-01-01 00:00   assets/amatmirror/lang/es_es.json
+## /tmp/proj/build/processIncludeJars/luaj-jse-3.0.1.jar
+Archive:  /tmp/proj/build/processIncludeJars/luaj-jse-3.0.1.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2015-04-29 22:30   META-INF/
+      107  2015-04-29 22:30   META-INF/MANIFEST.MF
+        0  2015-04-29 22:30   org/
+        0  2015-04-29 22:30   org/luaj/
+        0  2015-04-29 22:30   org/luaj/vm2/
+        0  2015-04-29 22:30   org/luaj/vm2/ast/
+        0  2015-04-29 22:30   org/luaj/vm2/compiler/
+        0  2015-04-29 22:30   org/luaj/vm2/lib/
+        0  2015-04-29 22:30   org/luaj/vm2/lib/jse/
+        0  2015-04-29 22:30   org/luaj/vm2/luajc/
+        0  2015-04-29 22:30   org/luaj/vm2/parser/
+        0  2015-04-29 22:30   org/luaj/vm2/script/
+        0  2015-04-29 22:30   org/luaj/vm2/server/
+     5281  2015-04-29 22:30   lua.class
+     3478  2015-04-29 22:30   luac.class
+      122  2015-04-29 22:30   luajc$1.class
+     1138  2015-04-29 22:30   luajc$InputFile.class
+      743  2015-04-29 22:30   luajc$LocalClassLoader.class
+     5859  2015-04-29 22:30   luajc.class
+     2582  2015-04-29 22:30   org/luaj/vm2/Buffer.class
+      946  2015-04-29 22:30   org/luaj/vm2/Globals$AbstractBufferedStream.class
+     1128  2015-04-29 22:30   org/luaj/vm2/Globals$BufferedStream.class
+      283  2015-04-29 22:30   org/luaj/vm2/Globals$Compiler.class
+      304  2015-04-29 22:30   org/luaj/vm2/Globals$Loader.class
+      701  2015-04-29 22:30   org/luaj/vm2/Globals$StrReader.class
+      803  2015-04-29 22:30   org/luaj/vm2/Globals$UTF8Stream.class
+      282  2015-04-29 22:30   org/luaj/vm2/Globals$Undumper.class
 ===== FIN DIAGNOSTICO =====
