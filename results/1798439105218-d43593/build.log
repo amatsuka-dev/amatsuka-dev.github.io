@@ -20,9 +20,9 @@ Fabric Loom: 1.9.2
 > Task :remapSourcesJar SKIPPED
 > Task :assemble
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798435490673.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798439157885.json
 
-BUILD SUCCESSFUL in 17s
+BUILD SUCCESSFUL in 18s
 5 actionable tasks: 5 executed
 
 ===== DIAGNOSTICO =====
@@ -36,7 +36,8 @@ BUILD SUCCESSFUL in 17s
 ./NUEVO_3.9.txt
 ./build.gradle
 ./gradle.properties
-./javac.20261228_045232.args
+./libs/LEEME.txt
+./libs/effortless-building.jar
 ./settings.gradle
 ./src/main/java/com/espejo/Arboles.java
 ./src/main/java/com/espejo/Biomas.java
@@ -92,6 +93,7 @@ BUILD SUCCESSFUL in 17s
 ./src/main/java/com/espejo/client/Modelo3d.java
 ./src/main/java/com/espejo/client/Paleta.java
 ./src/main/java/com/espejo/client/PanelEditor.java
+./src/main/java/com/espejo/client/PanelRegiones.java
 ./src/main/java/com/espejo/client/ShaderEstudio.java
 ./src/main/java/com/espejo/client/Utiles.java
 ./src/main/java/com/espejo/client/VistaBiomas.java
@@ -175,8 +177,6 @@ BUILD SUCCESSFUL in 17s
 ./src/main/resources/assets/amatmirror/textures/block/color_blanco.png
 ./src/main/resources/assets/amatmirror/textures/block/color_celeste.png
 ./src/main/resources/assets/amatmirror/textures/block/color_cian.png
-./src/main/resources/assets/amatmirror/textures/block/color_gris.png
-./src/main/resources/assets/amatmirror/textures/block/color_gris_claro.png
 --- build.gradle ---
 plugins {
     id 'fabric-loom' version "${loom_version}"
@@ -207,9 +207,21 @@ java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
 }
+
+
+// Effortless Building (Requios, LGPL-3.0) va dentro de AmatMirror sin modificar (jar-in-jar).
+def effortless = file('libs/effortless-building.jar')
+processResources {
+    from(effortless) { into 'META-INF/jars' }
+    doFirst {
+        if (!effortless.exists())
+            throw new GradleException('Falta libs/effortless-building.jar (lee libs/LEEME.txt)')
+    }
+}
 --- Version de Gradle ---
 Gradle 8.12.1
 --- Recursos procesados ---
+build/resources/main/META-INF/jars/effortless-building.jar
 build/resources/main/amatmirror.mixins.json
 build/resources/main/assets/amatmirror/blockstates/bloque_invisible.json
 build/resources/main/assets/amatmirror/blockstates/color_amarillo.json
@@ -291,28 +303,54 @@ build/resources/main/assets/amatmirror/textures/block/color_rosa.png
 build/resources/main/assets/amatmirror/textures/block/color_verde.png
 build/resources/main/assets/amatmirror/textures/gui/logo.png
 build/resources/main/assets/amatmirror/textures/gui/tab0.png
+build/resources/main/assets/amatmirror/textures/gui/tab0.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab1.png
+build/resources/main/assets/amatmirror/textures/gui/tab1.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab10.png
+build/resources/main/assets/amatmirror/textures/gui/tab10.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab11.png
+build/resources/main/assets/amatmirror/textures/gui/tab11.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab12.png
+build/resources/main/assets/amatmirror/textures/gui/tab12.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab13.png
+build/resources/main/assets/amatmirror/textures/gui/tab13.png.mcmeta
+build/resources/main/assets/amatmirror/textures/gui/tab14.png
+build/resources/main/assets/amatmirror/textures/gui/tab14.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab2.png
+build/resources/main/assets/amatmirror/textures/gui/tab2.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab3.png
+build/resources/main/assets/amatmirror/textures/gui/tab3.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab4.png
+build/resources/main/assets/amatmirror/textures/gui/tab4.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab5.png
+build/resources/main/assets/amatmirror/textures/gui/tab5.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab6.png
+build/resources/main/assets/amatmirror/textures/gui/tab6.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab7.png
+build/resources/main/assets/amatmirror/textures/gui/tab7.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab8.png
+build/resources/main/assets/amatmirror/textures/gui/tab8.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab9.png
+build/resources/main/assets/amatmirror/textures/gui/tab9.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool0.png
+build/resources/main/assets/amatmirror/textures/gui/tool0.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool1.png
+build/resources/main/assets/amatmirror/textures/gui/tool1.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool2.png
+build/resources/main/assets/amatmirror/textures/gui/tool2.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool3.png
+build/resources/main/assets/amatmirror/textures/gui/tool3.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool4.png
+build/resources/main/assets/amatmirror/textures/gui/tool4.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool5.png
+build/resources/main/assets/amatmirror/textures/gui/tool5.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool6.png
+build/resources/main/assets/amatmirror/textures/gui/tool6.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool7.png
+build/resources/main/assets/amatmirror/textures/gui/tool7.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool8.png
+build/resources/main/assets/amatmirror/textures/gui/tool8.png.mcmeta
+build/resources/main/assets/amatmirror/textures/item/plano_seleccion.png
 build/resources/main/data/amatmirror/loot_table/blocks/color_amarillo.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_azul.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_blanco.json
@@ -335,33 +373,33 @@ build/resources/main/fabric.mod.json
 Archive:  /tmp/proj/build/devlibs/AmatMirror-3.9.0-dev.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  2026-12-28 05:25   META-INF/
-       25  2026-12-28 05:25   META-INF/MANIFEST.MF
-        0  2026-12-28 05:25   com/
-        0  2026-12-28 05:25   com/espejo/
-    10858  2026-12-28 05:25   com/espejo/Paisaje.class
-    15503  2026-12-28 05:25   com/espejo/Montanas.class
-     5726  2026-12-28 05:25   com/espejo/Red$Obra.class
-     1838  2026-12-28 05:25   com/espejo/Copia.class
-     4284  2026-12-28 05:25   com/espejo/Extras$Subir.class
-     2342  2026-12-28 05:25   com/espejo/Red.class
-     3716  2026-12-28 05:25   com/espejo/Red$Progreso.class
-      848  2026-12-28 05:25   com/espejo/ConstructorRapido$1.class
-    10353  2026-12-28 05:25   com/espejo/Plantillas.class
-     1087  2026-12-28 05:25   com/espejo/MotorLua$2.class
-     6742  2026-12-28 05:25   com/espejo/Red$Pincel.class
-    16816  2026-12-28 05:25   com/espejo/Herramientas.class
-    29678  2026-12-28 05:25   com/espejo/Obras.class
-    21201  2026-12-28 05:25   com/espejo/Arboles.class
-     3752  2026-12-28 05:25   com/espejo/Voxeles.class
-     4641  2026-12-28 05:25   com/espejo/BloquesColor.class
-     6091  2026-12-28 05:25   com/espejo/PincelesAvanzados.class
-     4569  2026-12-28 05:25   com/espejo/Red$Trazado.class
-     1436  2026-12-28 05:25   com/espejo/VaritaItem.class
-     4763  2026-12-28 05:25   com/espejo/Extras$Lista.class
-     1002  2026-12-28 05:25   com/espejo/Extras$Trazo.class
-     6323  2026-12-28 05:25   com/espejo/Transformar.class
-    10228  2026-12-28 05:25   com/espejo/Espejo.class
+        0  2026-12-28 06:26   META-INF/
+       25  2026-12-28 06:26   META-INF/MANIFEST.MF
+     4314  2026-12-28 06:26   AmatMirror-refmap.json
+        0  2026-12-28 06:26   com/
+        0  2026-12-28 06:26   com/espejo/
+    30020  2026-12-28 06:26   com/espejo/Regiones.class
+     1041  2026-12-28 06:26   com/espejo/MotorLua$1.class
+     3989  2026-12-28 06:26   com/espejo/Red$Accion.class
+     9963  2026-12-28 06:26   com/espejo/ConstructorRapido.class
+     6323  2026-12-28 06:26   com/espejo/Transformar.class
+     6091  2026-12-28 06:26   com/espejo/PincelesAvanzados.class
+     2127  2026-12-28 06:26   com/espejo/Biomas$Cambio.class
+    13650  2026-12-28 06:26   com/espejo/Biomas.class
+    21201  2026-12-28 06:26   com/espejo/Arboles.class
+    15503  2026-12-28 06:26   com/espejo/Montanas.class
+     4907  2026-12-28 06:26   com/espejo/Marcos.class
+        0  2026-12-28 06:26   com/espejo/client/
+     8970  2026-12-28 06:26   com/espejo/client/Estilo.class
+     2182  2026-12-28 06:26   com/espejo/client/VistaBiomas$Cara.class
+     1729  2026-12-28 06:26   com/espejo/client/VistaSecciones$Caja.class
+     2346  2026-12-28 06:26   com/espejo/client/PanelEditor$Zona.class
+     2391  2026-12-28 06:26   com/espejo/client/Paleta.class
+    11203  2026-12-28 06:26   com/espejo/client/VistaBiomas.class
+     2081  2026-12-28 06:26   com/espejo/client/CampoEstudio$Boton.class
+     4348  2026-12-28 06:26   com/espejo/client/CampoEstudio.class
+    18208  2026-12-28 06:26   com/espejo/client/Explorador.class
+     5435  2026-12-28 06:26   com/espejo/client/Analisis.class
 ## /tmp/proj/build/libs/AmatMirror-3.9.0.jar
 Archive:  /tmp/proj/build/libs/AmatMirror-3.9.0.jar
   Length      Date    Time    Name
@@ -370,6 +408,7 @@ Archive:  /tmp/proj/build/libs/AmatMirror-3.9.0.jar
      4314  1980-01-01 00:00   AmatMirror-refmap.json
         0  1980-01-01 00:00   META-INF/
         0  1980-01-01 00:00   META-INF/jars/
+   958842  1980-01-01 00:00   META-INF/jars/effortless-building.jar
    359968  1980-01-01 00:00   META-INF/jars/luaj-jse-3.0.1.jar
       475  1980-01-01 00:00   amatmirror.mixins.json
         0  1980-01-01 00:00   assets/
@@ -392,7 +431,6 @@ Archive:  /tmp/proj/build/libs/AmatMirror-3.9.0.jar
        75  1980-01-01 00:00   assets/amatmirror/blockstates/color_rojo.json
        75  1980-01-01 00:00   assets/amatmirror/blockstates/color_rosa.json
        76  1980-01-01 00:00   assets/amatmirror/blockstates/color_verde.json
-        0  1980-01-01 00:00   assets/amatmirror/lang/
 ## /tmp/proj/build/processIncludeJars/luaj-jse-3.0.1.jar
 Archive:  /tmp/proj/build/processIncludeJars/luaj-jse-3.0.1.jar
   Length      Date    Time    Name
@@ -424,4 +462,35 @@ Archive:  /tmp/proj/build/processIncludeJars/luaj-jse-3.0.1.jar
       701  2015-04-29 22:30   org/luaj/vm2/Globals$StrReader.class
       803  2015-04-29 22:30   org/luaj/vm2/Globals$UTF8Stream.class
       282  2015-04-29 22:30   org/luaj/vm2/Globals$Undumper.class
+## /tmp/proj/build/resources/main/META-INF/jars/effortless-building.jar
+Archive:  /tmp/proj/build/resources/main/META-INF/jars/effortless-building.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+    11391  2026-07-26 21:52   assets/effortlessbuilding/lang/de_de.json
+    10491  2026-07-26 21:52   assets/effortlessbuilding/lang/en_us.json
+    11585  2026-07-26 21:52   assets/effortlessbuilding/lang/es_es.json
+    11670  2026-07-26 21:52   assets/effortlessbuilding/lang/fr_fr.json
+    11311  2026-07-26 21:52   assets/effortlessbuilding/lang/nl_nl.json
+    15007  2026-07-26 21:52   assets/effortlessbuilding/lang/ru_ru.json
+    10412  2026-07-26 21:52   assets/effortlessbuilding/lang/zh_cn.json
+      119  2026-07-26 21:52   assets/effortlessbuilding/models/item/randomizer_tool.json
+    52089  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/.create_icons.png-autosave.kra
+    51639  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/.widgets.png-autosave.kra
+     1055  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/building_icons.png
+    92250  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/container/.randomizertool.kra-autosave.kra
+      920  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/container/diamondrandomizerbag.png
+    10503  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/container/goldenrandomizerbag.png
+     1218  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/container/randomizerbag.png
+    94853  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/container/randomizertool.kra
+     1078  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/container/randomizertool.png
+     5631  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/icons.png
+     8083  2026-07-26 21:52   assets/effortlessbuilding/textures/gui/modifiers.png
+      432  2026-07-26 21:52   assets/effortlessbuilding/textures/item/buildingtechniquesbook.png
+     6121  2026-07-26 21:52   assets/effortlessbuilding/textures/item/diamondrandomizerbag.png
+      400  2026-07-26 21:52   assets/effortlessbuilding/textures/item/elastichand.png
+     5939  2026-07-26 21:52   assets/effortlessbuilding/textures/item/goldenrandomizerbag.png
+      395  2026-07-26 21:52   assets/effortlessbuilding/textures/item/muscles.png
+      394  2026-07-26 21:52   assets/effortlessbuilding/textures/item/randomizerbag.png
+    73492  2026-07-26 21:52   assets/effortlessbuilding/textures/item/randomizertool.kra
+      314  2026-07-26 21:52   assets/effortlessbuilding/textures/item/randomizertool.png
 ===== FIN DIAGNOSTICO =====
