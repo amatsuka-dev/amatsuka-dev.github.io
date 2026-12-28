@@ -20,7 +20,7 @@ Fabric Loom: 1.9.2
 > Task :remapSourcesJar SKIPPED
 > Task :assemble
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798439157885.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798456382749.json
 
 BUILD SUCCESSFUL in 18s
 5 actionable tasks: 5 executed
@@ -33,9 +33,40 @@ BUILD SUCCESSFUL in 18s
 ./NUEVO_2.0.txt
 ./NUEVO_3.0.txt
 ./NUEVO_3.1.txt
+./NUEVO_3.20.txt
+./NUEVO_3.21.txt
+./NUEVO_3.22.txt
+./NUEVO_3.23.txt
+./NUEVO_3.24.txt
+./NUEVO_3.25.txt
+./NUEVO_3.26.txt
+./NUEVO_3.27.txt
+./NUEVO_3.28.txt
+./NUEVO_3.29.txt
+./NUEVO_3.30.txt
+./NUEVO_3.31.txt
+./NUEVO_3.32.txt
+./NUEVO_3.33.txt
+./NUEVO_3.34.txt
+./NUEVO_3.35.txt
+./NUEVO_3.36.txt
+./NUEVO_3.37.txt
+./NUEVO_3.38.txt
+./NUEVO_3.39.txt
+./NUEVO_3.40.txt
+./NUEVO_3.41.txt
+./NUEVO_3.42.txt
+./NUEVO_3.43.txt
+./NUEVO_3.44.txt
 ./NUEVO_3.9.txt
 ./build.gradle
 ./gradle.properties
+./javac.20261228_023904.args
+./javac.20261228_024020.args
+./javac.20261228_025730.args
+./javac.20261228_084459.args
+./javac.20261228_091607.args
+./javac.20261228_091828.args
 ./libs/LEEME.txt
 ./libs/effortless-building.jar
 ./settings.gradle
@@ -83,100 +114,69 @@ BUILD SUCCESSFUL in 18s
 ./src/main/java/com/espejo/VaritaItem.java
 ./src/main/java/com/espejo/Voxeles.java
 ./src/main/java/com/espejo/client/Analisis.java
+./src/main/java/com/espejo/client/Arboleda.java
+./src/main/java/com/espejo/client/Biblioteca.java
 ./src/main/java/com/espejo/client/CampoEstudio.java
+./src/main/java/com/espejo/client/Catalogo.java
 ./src/main/java/com/espejo/client/ConstruccionCliente.java
 ./src/main/java/com/espejo/client/EditorCliente.java
 ./src/main/java/com/espejo/client/Estilo.java
 ./src/main/java/com/espejo/client/Explorador.java
+./src/main/java/com/espejo/client/Franja.java
 ./src/main/java/com/espejo/client/Jugador.java
 ./src/main/java/com/espejo/client/Marcador.java
+./src/main/java/com/espejo/client/MisArboles.java
 ./src/main/java/com/espejo/client/Modelo3d.java
 ./src/main/java/com/espejo/client/Paleta.java
 ./src/main/java/com/espejo/client/PanelEditor.java
+./src/main/java/com/espejo/client/PanelEffortless.java
+./src/main/java/com/espejo/client/PanelIa.java
 ./src/main/java/com/espejo/client/PanelRegiones.java
+./src/main/java/com/espejo/client/RuedaEffortless.java
+./src/main/java/com/espejo/client/SalirEditor.java
+./src/main/java/com/espejo/client/SelectorJugador.java
 ./src/main/java/com/espejo/client/ShaderEstudio.java
 ./src/main/java/com/espejo/client/Utiles.java
+./src/main/java/com/espejo/client/VentanaExportar.java
+./src/main/java/com/espejo/client/VentanaSchematics.java
 ./src/main/java/com/espejo/client/VistaBiomas.java
+./src/main/java/com/espejo/client/VistaRegiones.java
 ./src/main/java/com/espejo/client/VistaSecciones.java
+./src/main/java/com/espejo/client/ZonasSinNieve.java
+./src/main/java/com/espejo/ia/Generador.java
+./src/main/java/com/espejo/ia/Nube.java
+./src/main/java/com/espejo/ia/Ollama.java
+./src/main/java/com/espejo/ia/Schem.java
 ./src/main/java/com/espejo/mixin/BlockItemMixin.java
+./src/main/java/com/espejo/mixin/BucketItemAccessor.java
 ./src/main/java/com/espejo/mixin/ClienteAccessor.java
+./src/main/java/com/espejo/mixin/EstructuraAccessor.java
 ./src/main/java/com/espejo/mixin/FantasmaMixin.java
 ./src/main/java/com/espejo/mixin/InteraccionAccessor.java
 ./src/main/java/com/espejo/mixin/MouseMixin.java
+./src/main/java/com/espejo/mixin/NevadaMixin.java
+./src/main/java/com/espejo/mixin/RegionAparicionMixin.java
 ./src/main/java/com/espejo/mixin/RegionBloqueMixin.java
+./src/main/java/com/espejo/mixin/RegionClimaMixin.java
+./src/main/java/com/espejo/mixin/RegionCuboMixin.java
+./src/main/java/com/espejo/mixin/RegionCultivoMixin.java
 ./src/main/java/com/espejo/mixin/RegionEndermanMixin.java
 ./src/main/java/com/espejo/mixin/RegionExplosionMixin.java
+./src/main/java/com/espejo/mixin/RegionFlujoMixin.java
+./src/main/java/com/espejo/mixin/RegionFuegoMixin.java
 ./src/main/java/com/espejo/mixin/RegionMundoMixin.java
 ./src/main/java/com/espejo/mixin/RegionObjetoMixin.java
 ./src/main/java/com/espejo/mixin/RegionPuertaMixin.java
+./src/main/java/com/espejo/mixin/RegionRecogerMixin.java
+./src/main/java/com/espejo/mixin/RegionTntMixin.java
+./src/main/java/com/espejo/mixin/RegionTotemMixin.java
+./src/main/java/com/espejo/mixin/RegionVagonetaMixin.java
 ./src/main/resources/amatmirror.mixins.json
 ./src/main/resources/assets/amatmirror/blockstates/bloque_invisible.json
 ./src/main/resources/assets/amatmirror/blockstates/color_amarillo.json
 ./src/main/resources/assets/amatmirror/blockstates/color_azul.json
 ./src/main/resources/assets/amatmirror/blockstates/color_blanco.json
 ./src/main/resources/assets/amatmirror/blockstates/color_celeste.json
-./src/main/resources/assets/amatmirror/blockstates/color_cian.json
-./src/main/resources/assets/amatmirror/blockstates/color_gris.json
-./src/main/resources/assets/amatmirror/blockstates/color_gris_claro.json
-./src/main/resources/assets/amatmirror/blockstates/color_lima.json
-./src/main/resources/assets/amatmirror/blockstates/color_magenta.json
-./src/main/resources/assets/amatmirror/blockstates/color_marron.json
-./src/main/resources/assets/amatmirror/blockstates/color_morado.json
-./src/main/resources/assets/amatmirror/blockstates/color_naranja.json
-./src/main/resources/assets/amatmirror/blockstates/color_negro.json
-./src/main/resources/assets/amatmirror/blockstates/color_rojo.json
-./src/main/resources/assets/amatmirror/blockstates/color_rosa.json
-./src/main/resources/assets/amatmirror/blockstates/color_verde.json
-./src/main/resources/assets/amatmirror/lang/en_us.json
-./src/main/resources/assets/amatmirror/lang/es_ar.json
-./src/main/resources/assets/amatmirror/lang/es_es.json
-./src/main/resources/assets/amatmirror/lang/es_mx.json
-./src/main/resources/assets/amatmirror/models/block/bloque_invisible.json
-./src/main/resources/assets/amatmirror/models/block/color_amarillo.json
-./src/main/resources/assets/amatmirror/models/block/color_azul.json
-./src/main/resources/assets/amatmirror/models/block/color_base.json
-./src/main/resources/assets/amatmirror/models/block/color_blanco.json
-./src/main/resources/assets/amatmirror/models/block/color_celeste.json
-./src/main/resources/assets/amatmirror/models/block/color_cian.json
-./src/main/resources/assets/amatmirror/models/block/color_gris.json
-./src/main/resources/assets/amatmirror/models/block/color_gris_claro.json
-./src/main/resources/assets/amatmirror/models/block/color_lima.json
-./src/main/resources/assets/amatmirror/models/block/color_magenta.json
-./src/main/resources/assets/amatmirror/models/block/color_marron.json
-./src/main/resources/assets/amatmirror/models/block/color_morado.json
-./src/main/resources/assets/amatmirror/models/block/color_naranja.json
-./src/main/resources/assets/amatmirror/models/block/color_negro.json
-./src/main/resources/assets/amatmirror/models/block/color_rojo.json
-./src/main/resources/assets/amatmirror/models/block/color_rosa.json
-./src/main/resources/assets/amatmirror/models/block/color_verde.json
-./src/main/resources/assets/amatmirror/models/item/bloque_invisible.json
-./src/main/resources/assets/amatmirror/models/item/color_amarillo.json
-./src/main/resources/assets/amatmirror/models/item/color_azul.json
-./src/main/resources/assets/amatmirror/models/item/color_blanco.json
-./src/main/resources/assets/amatmirror/models/item/color_celeste.json
-./src/main/resources/assets/amatmirror/models/item/color_cian.json
-./src/main/resources/assets/amatmirror/models/item/color_gris.json
-./src/main/resources/assets/amatmirror/models/item/color_gris_claro.json
-./src/main/resources/assets/amatmirror/models/item/color_lima.json
-./src/main/resources/assets/amatmirror/models/item/color_magenta.json
-./src/main/resources/assets/amatmirror/models/item/color_marron.json
-./src/main/resources/assets/amatmirror/models/item/color_morado.json
-./src/main/resources/assets/amatmirror/models/item/color_naranja.json
-./src/main/resources/assets/amatmirror/models/item/color_negro.json
-./src/main/resources/assets/amatmirror/models/item/color_rojo.json
-./src/main/resources/assets/amatmirror/models/item/color_rosa.json
-./src/main/resources/assets/amatmirror/models/item/color_verde.json
-./src/main/resources/assets/amatmirror/models/item/espejo.json
-./src/main/resources/assets/amatmirror/models/item/varita.json
-./src/main/resources/assets/amatmirror/shaders/core/seleccion.fsh
-./src/main/resources/assets/amatmirror/shaders/core/seleccion.json
-./src/main/resources/assets/amatmirror/shaders/core/seleccion.vsh
-./src/main/resources/assets/amatmirror/textures/block/bloque_invisible.png
-./src/main/resources/assets/amatmirror/textures/block/color_amarillo.png
-./src/main/resources/assets/amatmirror/textures/block/color_azul.png
-./src/main/resources/assets/amatmirror/textures/block/color_blanco.png
-./src/main/resources/assets/amatmirror/textures/block/color_celeste.png
-./src/main/resources/assets/amatmirror/textures/block/color_cian.png
 --- build.gradle ---
 plugins {
     id 'fabric-loom' version "${loom_version}"
@@ -301,6 +301,10 @@ build/resources/main/assets/amatmirror/textures/block/color_negro.png
 build/resources/main/assets/amatmirror/textures/block/color_rojo.png
 build/resources/main/assets/amatmirror/textures/block/color_rosa.png
 build/resources/main/assets/amatmirror/textures/block/color_verde.png
+build/resources/main/assets/amatmirror/textures/gui/buscar.png
+build/resources/main/assets/amatmirror/textures/gui/engranaje.png
+build/resources/main/assets/amatmirror/textures/gui/filtro.png
+build/resources/main/assets/amatmirror/textures/gui/lapiz.png
 build/resources/main/assets/amatmirror/textures/gui/logo.png
 build/resources/main/assets/amatmirror/textures/gui/tab0.png
 build/resources/main/assets/amatmirror/textures/gui/tab0.png.mcmeta
@@ -316,6 +320,14 @@ build/resources/main/assets/amatmirror/textures/gui/tab13.png
 build/resources/main/assets/amatmirror/textures/gui/tab13.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab14.png
 build/resources/main/assets/amatmirror/textures/gui/tab14.png.mcmeta
+build/resources/main/assets/amatmirror/textures/gui/tab15.png
+build/resources/main/assets/amatmirror/textures/gui/tab15.png.mcmeta
+build/resources/main/assets/amatmirror/textures/gui/tab16.png
+build/resources/main/assets/amatmirror/textures/gui/tab16.png.mcmeta
+build/resources/main/assets/amatmirror/textures/gui/tab17.png
+build/resources/main/assets/amatmirror/textures/gui/tab17.png.mcmeta
+build/resources/main/assets/amatmirror/textures/gui/tab18.png
+build/resources/main/assets/amatmirror/textures/gui/tab18.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab2.png
 build/resources/main/assets/amatmirror/textures/gui/tab2.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tab3.png
@@ -369,48 +381,48 @@ build/resources/main/data/amatmirror/loot_table/blocks/color_rosa.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_verde.json
 build/resources/main/fabric.mod.json
 --- .jar generados ---
-## /tmp/proj/build/devlibs/AmatMirror-3.9.0-dev.jar
-Archive:  /tmp/proj/build/devlibs/AmatMirror-3.9.0-dev.jar
+## /tmp/proj/build/devlibs/AmatMirror-3.44.0-dev.jar
+Archive:  /tmp/proj/build/devlibs/AmatMirror-3.44.0-dev.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  2026-12-28 06:26   META-INF/
-       25  2026-12-28 06:26   META-INF/MANIFEST.MF
-     4314  2026-12-28 06:26   AmatMirror-refmap.json
-        0  2026-12-28 06:26   com/
-        0  2026-12-28 06:26   com/espejo/
-    30020  2026-12-28 06:26   com/espejo/Regiones.class
-     1041  2026-12-28 06:26   com/espejo/MotorLua$1.class
-     3989  2026-12-28 06:26   com/espejo/Red$Accion.class
-     9963  2026-12-28 06:26   com/espejo/ConstructorRapido.class
-     6323  2026-12-28 06:26   com/espejo/Transformar.class
-     6091  2026-12-28 06:26   com/espejo/PincelesAvanzados.class
-     2127  2026-12-28 06:26   com/espejo/Biomas$Cambio.class
-    13650  2026-12-28 06:26   com/espejo/Biomas.class
-    21201  2026-12-28 06:26   com/espejo/Arboles.class
-    15503  2026-12-28 06:26   com/espejo/Montanas.class
-     4907  2026-12-28 06:26   com/espejo/Marcos.class
-        0  2026-12-28 06:26   com/espejo/client/
-     8970  2026-12-28 06:26   com/espejo/client/Estilo.class
-     2182  2026-12-28 06:26   com/espejo/client/VistaBiomas$Cara.class
-     1729  2026-12-28 06:26   com/espejo/client/VistaSecciones$Caja.class
-     2346  2026-12-28 06:26   com/espejo/client/PanelEditor$Zona.class
-     2391  2026-12-28 06:26   com/espejo/client/Paleta.class
-    11203  2026-12-28 06:26   com/espejo/client/VistaBiomas.class
-     2081  2026-12-28 06:26   com/espejo/client/CampoEstudio$Boton.class
-     4348  2026-12-28 06:26   com/espejo/client/CampoEstudio.class
-    18208  2026-12-28 06:26   com/espejo/client/Explorador.class
-     5435  2026-12-28 06:26   com/espejo/client/Analisis.class
-## /tmp/proj/build/libs/AmatMirror-3.9.0.jar
-Archive:  /tmp/proj/build/libs/AmatMirror-3.9.0.jar
+        0  2026-12-28 11:13   META-INF/
+       25  2026-12-28 11:13   META-INF/MANIFEST.MF
+     9398  2026-12-28 11:13   AmatMirror-refmap.json
+        0  2026-12-28 11:13   com/
+        0  2026-12-28 11:13   com/espejo/
+    45651  2026-12-28 11:13   com/espejo/Regiones.class
+     1041  2026-12-28 11:13   com/espejo/MotorLua$1.class
+     3989  2026-12-28 11:13   com/espejo/Red$Accion.class
+     9963  2026-12-28 11:13   com/espejo/ConstructorRapido.class
+     6323  2026-12-28 11:13   com/espejo/Transformar.class
+     6091  2026-12-28 11:13   com/espejo/PincelesAvanzados.class
+     2127  2026-12-28 11:13   com/espejo/Biomas$Cambio.class
+    13650  2026-12-28 11:13   com/espejo/Biomas.class
+    40843  2026-12-28 11:13   com/espejo/Arboles.class
+    15503  2026-12-28 11:13   com/espejo/Montanas.class
+     4907  2026-12-28 11:13   com/espejo/Marcos.class
+        0  2026-12-28 11:13   com/espejo/client/
+     9367  2026-12-28 11:13   com/espejo/client/Estilo.class
+     2307  2026-12-28 11:13   com/espejo/client/SelectorJugador$Ficha.class
+     2182  2026-12-28 11:13   com/espejo/client/VistaBiomas$Cara.class
+     1729  2026-12-28 11:13   com/espejo/client/VistaSecciones$Caja.class
+     4203  2026-12-28 11:13   com/espejo/client/Arboleda$Arbol.class
+     3269  2026-12-28 11:13   com/espejo/client/Catalogo$Entrada.class
+     2346  2026-12-28 11:13   com/espejo/client/PanelEditor$Zona.class
+    10434  2026-12-28 11:13   com/espejo/client/VistaRegiones.class
+     2391  2026-12-28 11:13   com/espejo/client/Paleta.class
+    11852  2026-12-28 11:13   com/espejo/client/MisArboles.class
+## /tmp/proj/build/libs/AmatMirror-3.44.0.jar
+Archive:  /tmp/proj/build/libs/AmatMirror-3.44.0.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
       415  1980-01-01 00:00   META-INF/MANIFEST.MF
-     4314  1980-01-01 00:00   AmatMirror-refmap.json
+     9398  1980-01-01 00:00   AmatMirror-refmap.json
         0  1980-01-01 00:00   META-INF/
         0  1980-01-01 00:00   META-INF/jars/
    958842  1980-01-01 00:00   META-INF/jars/effortless-building.jar
    359968  1980-01-01 00:00   META-INF/jars/luaj-jse-3.0.1.jar
-      475  1980-01-01 00:00   amatmirror.mixins.json
+      794  1980-01-01 00:00   amatmirror.mixins.json
         0  1980-01-01 00:00   assets/
         0  1980-01-01 00:00   assets/amatmirror/
         0  1980-01-01 00:00   assets/amatmirror/blockstates/
