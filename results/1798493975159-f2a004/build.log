@@ -6,6 +6,9 @@ Fabric Loom: 1.9.2
 :remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
 > Task :processResources
 > Task :classes
 > Task :jar
@@ -20,9 +23,11 @@ Fabric Loom: 1.9.2
 > Task :remapSourcesJar SKIPPED
 > Task :assemble
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798456113524.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798494029803.json
 
-BUILD SUCCESSFUL in 22s
+[Incubating] Problems report is available at: file:///tmp/proj/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 16s
 5 actionable tasks: 5 executed
 
 ===== DIAGNOSTICO =====
@@ -56,38 +61,62 @@ BUILD SUCCESSFUL in 22s
 ./NUEVO_3.40.txt
 ./NUEVO_3.41.txt
 ./NUEVO_3.42.txt
+./NUEVO_3.43.txt
+./NUEVO_3.44.txt
+./NUEVO_3.45.txt
+./NUEVO_3.46.txt
+./NUEVO_3.47.txt
+./NUEVO_3.48.txt
+./NUEVO_3.49.txt
+./NUEVO_3.50.txt
+./NUEVO_3.51.txt
+./NUEVO_3.52.txt
+./NUEVO_3.53.txt
+./NUEVO_3.54.txt
+./NUEVO_3.55.txt
+./NUEVO_3.56.txt
+./NUEVO_3.57.txt
+./NUEVO_3.58.txt
+./NUEVO_3.59.txt
+./NUEVO_3.60.txt
+./NUEVO_3.61.txt
 ./NUEVO_3.9.txt
+./VISTA_PREVIA_SHADER.png
+./VISTA_PREVIA_SHADER_LATERAL.png
 ./build.gradle
 ./gradle.properties
-./javac.20261228_023904.args
-./javac.20261228_024020.args
-./javac.20261228_025730.args
-./javac.20261228_084459.args
-./javac.20261228_091607.args
-./javac.20261228_091828.args
 ./libs/LEEME.txt
 ./libs/effortless-building.jar
 ./settings.gradle
+./src/main/java/com/espejo/Ambiente.java
 ./src/main/java/com/espejo/Arboles.java
 ./src/main/java/com/espejo/Biomas.java
+./src/main/java/com/espejo/BiomasPropios.java
 ./src/main/java/com/espejo/BloqueTexto.java
 ./src/main/java/com/espejo/BloquesColor.java
 ./src/main/java/com/espejo/Blueprints.java
+./src/main/java/com/espejo/Bosque.java
+./src/main/java/com/espejo/BosqueObra.java
 ./src/main/java/com/espejo/Comandos.java
 ./src/main/java/com/espejo/Completas.java
 ./src/main/java/com/espejo/ConstructorRapido.java
 ./src/main/java/com/espejo/Copia.java
 ./src/main/java/com/espejo/Cubeta.java
 ./src/main/java/com/espejo/Degradado.java
+./src/main/java/com/espejo/Dimensiones.java
+./src/main/java/com/espejo/DisenoPortal.java
+./src/main/java/com/espejo/DisenosAldea.java
 ./src/main/java/com/espejo/Editor.java
 ./src/main/java/com/espejo/Espejo.java
 ./src/main/java/com/espejo/EspejoItem.java
 ./src/main/java/com/espejo/EspejoMod.java
 ./src/main/java/com/espejo/Estructuras.java
+./src/main/java/com/espejo/EstructurasMundo.java
 ./src/main/java/com/espejo/Estudio.java
 ./src/main/java/com/espejo/Extras.java
 ./src/main/java/com/espejo/Formas.java
 ./src/main/java/com/espejo/Geometria.java
+./src/main/java/com/espejo/GeometriaBosque.java
 ./src/main/java/com/espejo/Guias.java
 ./src/main/java/com/espejo/Herramientas.java
 ./src/main/java/com/espejo/Historial.java
@@ -99,21 +128,33 @@ BUILD SUCCESSFUL in 22s
 ./src/main/java/com/espejo/MotorLua.java
 ./src/main/java/com/espejo/MotorVoxel.java
 ./src/main/java/com/espejo/Mundo.java
+./src/main/java/com/espejo/Naturaleza.java
 ./src/main/java/com/espejo/Notas.java
+./src/main/java/com/espejo/NubesAldeas.java
 ./src/main/java/com/espejo/Obras.java
 ./src/main/java/com/espejo/Paisaje.java
+./src/main/java/com/espejo/Permiso.java
 ./src/main/java/com/espejo/Pestana.java
 ./src/main/java/com/espejo/PincelesAvanzados.java
 ./src/main/java/com/espejo/Plantillas.java
+./src/main/java/com/espejo/PortalBloque.java
+./src/main/java/com/espejo/Portales.java
 ./src/main/java/com/espejo/Red.java
+./src/main/java/com/espejo/Reemplazos.java
 ./src/main/java/com/espejo/Regiones.java
+./src/main/java/com/espejo/RegistroBosque.java
+./src/main/java/com/espejo/ReglasDimension.java
 ./src/main/java/com/espejo/Sesion.java
+./src/main/java/com/espejo/Terreno.java
 ./src/main/java/com/espejo/Transformar.java
 ./src/main/java/com/espejo/VaritaItem.java
 ./src/main/java/com/espejo/Voxeles.java
+./src/main/java/com/espejo/client/AmbienteCliente.java
 ./src/main/java/com/espejo/client/Analisis.java
 ./src/main/java/com/espejo/client/Arboleda.java
+./src/main/java/com/espejo/client/Barreras.java
 ./src/main/java/com/espejo/client/Biblioteca.java
+./src/main/java/com/espejo/client/Cambios.java
 ./src/main/java/com/espejo/client/CampoEstudio.java
 ./src/main/java/com/espejo/client/Catalogo.java
 ./src/main/java/com/espejo/client/ConstruccionCliente.java
@@ -123,6 +164,7 @@ BUILD SUCCESSFUL in 22s
 ./src/main/java/com/espejo/client/Franja.java
 ./src/main/java/com/espejo/client/Jugador.java
 ./src/main/java/com/espejo/client/Marcador.java
+./src/main/java/com/espejo/client/MesaPortal.java
 ./src/main/java/com/espejo/client/MisArboles.java
 ./src/main/java/com/espejo/client/Modelo3d.java
 ./src/main/java/com/espejo/client/Paleta.java
@@ -130,53 +172,16 @@ BUILD SUCCESSFUL in 22s
 ./src/main/java/com/espejo/client/PanelEffortless.java
 ./src/main/java/com/espejo/client/PanelIa.java
 ./src/main/java/com/espejo/client/PanelRegiones.java
-./src/main/java/com/espejo/client/RuedaEffortless.java
-./src/main/java/com/espejo/client/SalirEditor.java
-./src/main/java/com/espejo/client/SelectorJugador.java
-./src/main/java/com/espejo/client/ShaderEstudio.java
-./src/main/java/com/espejo/client/Utiles.java
-./src/main/java/com/espejo/client/VentanaExportar.java
-./src/main/java/com/espejo/client/VentanaSchematics.java
-./src/main/java/com/espejo/client/VistaBiomas.java
-./src/main/java/com/espejo/client/VistaRegiones.java
-./src/main/java/com/espejo/client/VistaSecciones.java
-./src/main/java/com/espejo/client/ZonasSinNieve.java
-./src/main/java/com/espejo/ia/Generador.java
-./src/main/java/com/espejo/ia/Ollama.java
-./src/main/java/com/espejo/ia/Schem.java
-./src/main/java/com/espejo/mixin/BlockItemMixin.java
-./src/main/java/com/espejo/mixin/BucketItemAccessor.java
-./src/main/java/com/espejo/mixin/ClienteAccessor.java
-./src/main/java/com/espejo/mixin/EstructuraAccessor.java
-./src/main/java/com/espejo/mixin/FantasmaMixin.java
-./src/main/java/com/espejo/mixin/InteraccionAccessor.java
-./src/main/java/com/espejo/mixin/MouseMixin.java
-./src/main/java/com/espejo/mixin/NevadaMixin.java
-./src/main/java/com/espejo/mixin/RegionAparicionMixin.java
-./src/main/java/com/espejo/mixin/RegionBloqueMixin.java
-./src/main/java/com/espejo/mixin/RegionClimaMixin.java
-./src/main/java/com/espejo/mixin/RegionCuboMixin.java
-./src/main/java/com/espejo/mixin/RegionCultivoMixin.java
-./src/main/java/com/espejo/mixin/RegionEndermanMixin.java
-./src/main/java/com/espejo/mixin/RegionExplosionMixin.java
-./src/main/java/com/espejo/mixin/RegionFlujoMixin.java
-./src/main/java/com/espejo/mixin/RegionFuegoMixin.java
-./src/main/java/com/espejo/mixin/RegionMundoMixin.java
-./src/main/java/com/espejo/mixin/RegionObjetoMixin.java
-./src/main/java/com/espejo/mixin/RegionPuertaMixin.java
-./src/main/java/com/espejo/mixin/RegionRecogerMixin.java
-./src/main/java/com/espejo/mixin/RegionTntMixin.java
-./src/main/java/com/espejo/mixin/RegionTotemMixin.java
-./src/main/java/com/espejo/mixin/RegionVagonetaMixin.java
-./src/main/resources/amatmirror.mixins.json
-./src/main/resources/assets/amatmirror/blockstates/bloque_invisible.json
-./src/main/resources/assets/amatmirror/blockstates/color_amarillo.json
-./src/main/resources/assets/amatmirror/blockstates/color_azul.json
-./src/main/resources/assets/amatmirror/blockstates/color_blanco.json
-./src/main/resources/assets/amatmirror/blockstates/color_celeste.json
-./src/main/resources/assets/amatmirror/blockstates/color_cian.json
-./src/main/resources/assets/amatmirror/blockstates/color_gris.json
-./src/main/resources/assets/amatmirror/blockstates/color_gris_claro.json
+./src/main/java/com/espejo/client/PantallaAldeas.java
+./src/main/java/com/espejo/client/PantallaAm.java
+./src/main/java/com/espejo/client/PantallaAmbiente.java
+./src/main/java/com/espejo/client/PantallaBiomas.java
+./src/main/java/com/espejo/client/PantallaCrearDimension.java
+./src/main/java/com/espejo/client/PantallaDimensiones.java
+./src/main/java/com/espejo/client/PantallaEditarDimension.java
+./src/main/java/com/espejo/client/PantallaEstructuras.java
+./src/main/java/com/espejo/client/PantallaNaturaleza.java
+./src/main/java/com/espejo/client/PantallaReglas.java
 --- build.gradle ---
 plugins {
     id 'fabric-loom' version "${loom_version}"
@@ -240,6 +245,7 @@ build/resources/main/assets/amatmirror/blockstates/color_negro.json
 build/resources/main/assets/amatmirror/blockstates/color_rojo.json
 build/resources/main/assets/amatmirror/blockstates/color_rosa.json
 build/resources/main/assets/amatmirror/blockstates/color_verde.json
+build/resources/main/assets/amatmirror/blockstates/portal.json
 build/resources/main/assets/amatmirror/lang/en_us.json
 build/resources/main/assets/amatmirror/lang/es_ar.json
 build/resources/main/assets/amatmirror/lang/es_es.json
@@ -262,6 +268,7 @@ build/resources/main/assets/amatmirror/models/block/color_negro.json
 build/resources/main/assets/amatmirror/models/block/color_rojo.json
 build/resources/main/assets/amatmirror/models/block/color_rosa.json
 build/resources/main/assets/amatmirror/models/block/color_verde.json
+build/resources/main/assets/amatmirror/models/block/portal_vacio.json
 build/resources/main/assets/amatmirror/models/item/bloque_invisible.json
 build/resources/main/assets/amatmirror/models/item/color_amarillo.json
 build/resources/main/assets/amatmirror/models/item/color_azul.json
@@ -281,6 +288,9 @@ build/resources/main/assets/amatmirror/models/item/color_rosa.json
 build/resources/main/assets/amatmirror/models/item/color_verde.json
 build/resources/main/assets/amatmirror/models/item/espejo.json
 build/resources/main/assets/amatmirror/models/item/varita.json
+build/resources/main/assets/amatmirror/shaders/core/portal_diseno.fsh
+build/resources/main/assets/amatmirror/shaders/core/portal_diseno.json
+build/resources/main/assets/amatmirror/shaders/core/portal_diseno.vsh
 build/resources/main/assets/amatmirror/shaders/core/seleccion.fsh
 build/resources/main/assets/amatmirror/shaders/core/seleccion.json
 build/resources/main/assets/amatmirror/shaders/core/seleccion.vsh
@@ -363,6 +373,8 @@ build/resources/main/assets/amatmirror/textures/gui/tool7.png.mcmeta
 build/resources/main/assets/amatmirror/textures/gui/tool8.png
 build/resources/main/assets/amatmirror/textures/gui/tool8.png.mcmeta
 build/resources/main/assets/amatmirror/textures/item/plano_seleccion.png
+build/resources/main/assets/amatmirror/textures/portal/vortices.png
+build/resources/main/assets/amatmirror/textures/portal/vortices.png.mcmeta
 build/resources/main/data/amatmirror/loot_table/blocks/color_amarillo.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_azul.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_blanco.json
@@ -381,48 +393,48 @@ build/resources/main/data/amatmirror/loot_table/blocks/color_rosa.json
 build/resources/main/data/amatmirror/loot_table/blocks/color_verde.json
 build/resources/main/fabric.mod.json
 --- .jar generados ---
-## /tmp/proj/build/devlibs/AmatMirror-3.42.0-dev.jar
-Archive:  /tmp/proj/build/devlibs/AmatMirror-3.42.0-dev.jar
+## /tmp/proj/build/devlibs/AmatMirror-3.61.0-dev.jar
+Archive:  /tmp/proj/build/devlibs/AmatMirror-3.61.0-dev.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
-        0  2026-12-28 11:08   META-INF/
-       25  2026-12-28 11:08   META-INF/MANIFEST.MF
-        0  2026-12-28 11:08   com/
-        0  2026-12-28 11:08   com/espejo/
-    12842  2026-12-28 11:08   com/espejo/Paisaje.class
-    15503  2026-12-28 11:08   com/espejo/Montanas.class
-     5726  2026-12-28 11:08   com/espejo/Red$Obra.class
-     1838  2026-12-28 11:08   com/espejo/Copia.class
-     4284  2026-12-28 11:08   com/espejo/Extras$Subir.class
-     2342  2026-12-28 11:08   com/espejo/Red.class
-     3716  2026-12-28 11:08   com/espejo/Red$Progreso.class
-      848  2026-12-28 11:08   com/espejo/ConstructorRapido$1.class
-    10353  2026-12-28 11:08   com/espejo/Plantillas.class
-     1087  2026-12-28 11:08   com/espejo/MotorLua$2.class
-     6742  2026-12-28 11:08   com/espejo/Red$Pincel.class
-    16816  2026-12-28 11:08   com/espejo/Herramientas.class
-    29678  2026-12-28 11:08   com/espejo/Obras.class
-    40843  2026-12-28 11:08   com/espejo/Arboles.class
-     3752  2026-12-28 11:08   com/espejo/Voxeles.class
-        0  2026-12-28 11:08   com/espejo/ia/
-     7632  2026-12-28 11:08   com/espejo/ia/Ollama.class
-     5088  2026-12-28 11:08   com/espejo/ia/Schem.class
-    11270  2026-12-28 11:08   com/espejo/ia/Generador.class
-     2458  2026-12-28 11:08   com/espejo/ia/Generador$Paleta.class
-     1865  2026-12-28 11:08   com/espejo/ia/Generador$Obra.class
-     4641  2026-12-28 11:08   com/espejo/BloquesColor.class
-     6091  2026-12-28 11:08   com/espejo/PincelesAvanzados.class
-## /tmp/proj/build/libs/AmatMirror-3.42.0.jar
-Archive:  /tmp/proj/build/libs/AmatMirror-3.42.0.jar
+        0  2026-12-28 21:40   META-INF/
+       25  2026-12-28 21:40   META-INF/MANIFEST.MF
+        0  2026-12-28 21:40   com/
+        0  2026-12-28 21:40   com/espejo/
+     1936  2026-12-28 21:40   com/espejo/Red$ArbolZona.class
+    14251  2026-12-28 21:40   com/espejo/Paisaje.class
+     1756  2026-12-28 21:40   com/espejo/Portales$Posicion.class
+    15503  2026-12-28 21:40   com/espejo/Montanas.class
+    14691  2026-12-28 21:40   com/espejo/BiomasPropios.class
+     4451  2026-12-28 21:40   com/espejo/Ambiente$Datos.class
+     5726  2026-12-28 21:40   com/espejo/Red$Obra.class
+     1838  2026-12-28 21:40   com/espejo/Copia.class
+     1584  2026-12-28 21:40   com/espejo/Dimensiones$Dim.class
+     1829  2026-12-28 21:40   com/espejo/GeometriaBosque$Zona$Arista.class
+     4284  2026-12-28 21:40   com/espejo/Extras$Subir.class
+     2870  2026-12-28 21:40   com/espejo/Red.class
+     3716  2026-12-28 21:40   com/espejo/Red$Progreso.class
+      848  2026-12-28 21:40   com/espejo/ConstructorRapido$1.class
+    10353  2026-12-28 21:40   com/espejo/Plantillas.class
+     1087  2026-12-28 21:40   com/espejo/MotorLua$2.class
+     1848  2026-12-28 21:40   com/espejo/GeometriaBosque$Reservas.class
+     6742  2026-12-28 21:40   com/espejo/Red$Pincel.class
+    27678  2026-12-28 21:40   com/espejo/BosqueObra.class
+    16816  2026-12-28 21:40   com/espejo/Herramientas.class
+     2250  2026-12-28 21:40   com/espejo/GeometriaBosque$Rect.class
+    29678  2026-12-28 21:40   com/espejo/Obras.class
+    40843  2026-12-28 21:40   com/espejo/Arboles.class
+## /tmp/proj/build/libs/AmatMirror-3.61.0.jar
+Archive:  /tmp/proj/build/libs/AmatMirror-3.61.0.jar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
       415  1980-01-01 00:00   META-INF/MANIFEST.MF
-     9398  1980-01-01 00:00   AmatMirror-refmap.json
+    11968  1980-01-01 00:00   AmatMirror-refmap.json
         0  1980-01-01 00:00   META-INF/
         0  1980-01-01 00:00   META-INF/jars/
    958842  1980-01-01 00:00   META-INF/jars/effortless-building.jar
    359968  1980-01-01 00:00   META-INF/jars/luaj-jse-3.0.1.jar
-      794  1980-01-01 00:00   amatmirror.mixins.json
+      954  1980-01-01 00:00   amatmirror.mixins.json
         0  1980-01-01 00:00   assets/
         0  1980-01-01 00:00   assets/amatmirror/
         0  1980-01-01 00:00   assets/amatmirror/blockstates/
